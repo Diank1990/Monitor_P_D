@@ -1,6 +1,12 @@
 {
  "execucoes": [
   {
+   "data": "2026-12-02 05:03",
+   "painel": "2026-11-29",
+   "alteracoes": 0,
+   "carga_inicial": false
+  },
+  {
    "data": "2026-11-30 20:26",
    "painel": "2026-11-26",
    "alteracoes": 53,
