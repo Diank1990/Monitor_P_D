@@ -1,6 +1,12 @@
 {
  "execucoes": [
   {
+   "data": "2026-12-05 15:48",
+   "painel": "2026-12-04",
+   "alteracoes": 10,
+   "carga_inicial": false
+  },
+  {
    "data": "2026-12-04 16:11",
    "painel": "2026-12-03",
    "alteracoes": 0,
@@ -128,6 +134,116 @@
   }
  ],
  "eventos": [
+  {
+   "data": "2026-12-05 15:48",
+   "painel": "2026-12-04",
+   "edital": "Cooperamais Brasil - Empresas",
+   "ref": "#2385715",
+   "cnpj": "44.749.580/0001-90",
+   "proponente": "URUPOLPAS COMERCIO DE PRODUTOS ALIMENTICIOS LTDA",
+   "tipo": "Incluída no painel",
+   "de": null,
+   "para": "Em análise (Habilitação)"
+  },
+  {
+   "data": "2026-12-05 15:48",
+   "painel": "2026-12-04",
+   "edital": "Cooperamais Brasil - Empresas",
+   "ref": "#2398821",
+   "cnpj": "35.300.055/0001-00",
+   "proponente": "Pasin Maquinas e Implementos Agricolas Ltda",
+   "tipo": "Incluída no painel",
+   "de": null,
+   "para": "Em análise (Habilitação)"
+  },
+  {
+   "data": "2026-12-05 15:48",
+   "painel": "2026-12-04",
+   "edital": "Mais Inovação - Economia Circular e Cidades Sustentáveis - 2",
+   "ref": "3678/26",
+   "cnpj": "33.296.079/0001-07",
+   "proponente": "AIPLATES TECNOLOGIA DA COMUNICACAO LTDA",
+   "tipo": "Mudança de fase",
+   "de": "Habilitação",
+   "para": "Análise de Mérito"
+  },
+  {
+   "data": "2026-12-05 15:48",
+   "painel": "2026-12-04",
+   "edital": "Mais Inovação - Transição Energética - 2",
+   "ref": "4242/26",
+   "cnpj": "45.236.599/0001-03",
+   "proponente": "INEDITA BIO LTDA",
+   "tipo": "Mudança de fase",
+   "de": "Habilitação",
+   "para": "Análise de Mérito"
+  },
+  {
+   "data": "2026-12-05 15:48",
+   "painel": "2026-12-04",
+   "edital": "Mais Inovação - Transição Energética - 2",
+   "ref": "4261/26",
+   "cnpj": "03.237.583/0001-67",
+   "proponente": "COPA ENERGIA S.A.",
+   "tipo": "Mudança de fase",
+   "de": "Habilitação",
+   "para": "Análise de Mérito"
+  },
+  {
+   "data": "2026-12-05 15:48",
+   "painel": "2026-12-04",
+   "edital": "Mais Inovação - Transição Energética - 2",
+   "ref": "4437/26",
+   "cnpj": "33.592.510/0001-54",
+   "proponente": "Vale S.A.",
+   "tipo": "Mudança de fase",
+   "de": "Habilitação",
+   "para": "Análise de Mérito"
+  },
+  {
+   "data": "2026-12-05 15:48",
+   "painel": "2026-12-04",
+   "edital": "Mais Inovação - Transição Energética - 2",
+   "ref": "4511/26",
+   "cnpj": "28.673.609/0001-40",
+   "proponente": "Tracel Industrial, Comercio e Serviços Ltda.",
+   "tipo": "Mudança de fase",
+   "de": "Habilitação",
+   "para": "Análise de Mérito"
+  },
+  {
+   "data": "2026-12-05 15:48",
+   "painel": "2026-12-04",
+   "edital": "Mais Inovação - Transição Energética - 2",
+   "ref": "4532/26",
+   "cnpj": "23.382.803/0001-53",
+   "proponente": "Despa Desenvolvimento de Projetos Ltda",
+   "tipo": "Mudança de fase",
+   "de": "Habilitação",
+   "para": "Análise de Mérito"
+  },
+  {
+   "data": "2026-12-05 15:48",
+   "painel": "2026-12-04",
+   "edital": "Mais Inovação - Transição Energética - 2",
+   "ref": "4562/26",
+   "cnpj": "45.468.980/0001-90",
+   "proponente": "Ramires Reflostamentos Ltda",
+   "tipo": "Mudança de fase",
+   "de": "Habilitação",
+   "para": "Análise de Mérito"
+  },
+  {
+   "data": "2026-12-05 15:48",
+   "painel": "2026-12-04",
+   "edital": "Mais Inovação - Transição Energética - 2",
+   "ref": "4563/26",
+   "cnpj": "54.174.041/0001-23",
+   "proponente": "Acelen  Agro S.A.",
+   "tipo": "Mudança de fase",
+   "de": "Habilitação",
+   "para": "Análise de Mérito"
+  },
   {
    "data": "2026-12-02 14:39",
    "painel": "2026-12-01",

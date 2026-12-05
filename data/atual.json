@@ -1,5 +1,5 @@
 {
- "painel_atualizado_em": "2026-12-03",
+ "painel_atualizado_em": "2026-12-04",
  "editais": {
   "Cooperamais Brasil - Empresas": {
    "titulo": "Finep Cooperamais Brasil Tecnologias – Empresas",
@@ -125,6 +125,34 @@
    "fase": "Habilitação",
    "valor_aprovado": null,
    "valor_solicitado": 8261829.04,
+   "resumo": null
+  },
+  {
+   "edital": "Cooperamais Brasil - Empresas",
+   "ref": "#2385715",
+   "cnpj": "44.749.580/0001-90",
+   "proponente": "URUPOLPAS COMERCIO DE PRODUTOS ALIMENTICIOS LTDA",
+   "linha": "Desenvolvimento de sistemas de processamento e beneficiamento de produtos agrícolas",
+   "uf": "AM",
+   "situacao": "Em análise",
+   "status": "Enviado",
+   "fase": "Habilitação",
+   "valor_aprovado": null,
+   "valor_solicitado": null,
+   "resumo": null
+  },
+  {
+   "edital": "Cooperamais Brasil - Empresas",
+   "ref": "#2398821",
+   "cnpj": "35.300.055/0001-00",
+   "proponente": "Pasin Maquinas e Implementos Agricolas Ltda",
+   "linha": "Desenvolvimento ou adaptação de máquinas agrícolas autopropulsadas para plantio e colheita de culturas relevantes para a agricultura familiar",
+   "uf": "RS",
+   "situacao": "Em análise",
+   "status": "Enviado",
+   "fase": "Habilitação",
+   "valor_aprovado": null,
+   "valor_solicitado": null,
    "resumo": null
   },
   {
@@ -11140,7 +11168,7 @@
    "uf": "MG",
    "situacao": "Em análise",
    "status": "Em análise",
-   "fase": "Habilitação",
+   "fase": "Análise de Mérito",
    "valor_aprovado": null,
    "valor_solicitado": 7212253.5,
    "resumo": null
@@ -41982,7 +42010,7 @@
    "uf": "SC",
    "situacao": "Em análise",
    "status": "Em análise",
-   "fase": "Habilitação",
+   "fase": "Análise de Mérito",
    "valor_aprovado": null,
    "valor_solicitado": 17317032.99,
    "resumo": null
@@ -42136,7 +42164,7 @@
    "uf": "RJ",
    "situacao": "Em análise",
    "status": "Em análise",
-   "fase": "Habilitação",
+   "fase": "Análise de Mérito",
    "valor_aprovado": null,
    "valor_solicitado": 10346723.8,
    "resumo": null
@@ -42864,7 +42892,7 @@
    "uf": "MG",
    "situacao": "Em análise",
    "status": "Em análise",
-   "fase": "Habilitação",
+   "fase": "Análise de Mérito",
    "valor_aprovado": null,
    "valor_solicitado": 8807034.71,
    "resumo": null
@@ -43550,7 +43578,7 @@
    "uf": "RJ",
    "situacao": "Em análise",
    "status": "Em análise",
-   "fase": "Habilitação",
+   "fase": "Análise de Mérito",
    "valor_aprovado": null,
    "valor_solicitado": 19906951.2,
    "resumo": null
@@ -43774,7 +43802,7 @@
    "uf": "MG",
    "situacao": "Em análise",
    "status": "Em análise",
-   "fase": "Habilitação",
+   "fase": "Análise de Mérito",
    "valor_aprovado": null,
    "valor_solicitado": 9172844.3,
    "resumo": null
@@ -44110,7 +44138,7 @@
    "uf": "MS",
    "situacao": "Em análise",
    "status": "Em análise",
-   "fase": "Habilitação",
+   "fase": "Análise de Mérito",
    "valor_aprovado": null,
    "valor_solicitado": 6109105.73,
    "resumo": null
@@ -44124,7 +44152,7 @@
    "uf": "MG",
    "situacao": "Em análise",
    "status": "Em análise",
-   "fase": "Habilitação",
+   "fase": "Análise de Mérito",
    "valor_aprovado": null,
    "valor_solicitado": 38297697.32,
    "resumo": null
@@ -44312,5 +44340,5 @@
    "resumo": null
   }
  ],
- "coletado_em": "2026-12-04 16:11"
+ "coletado_em": "2026-12-05 15:48"
 }
