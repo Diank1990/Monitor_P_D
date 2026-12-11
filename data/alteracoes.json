@@ -1,6 +1,12 @@
 {
  "execucoes": [
   {
+   "data": "2026-12-11 00:35",
+   "painel": "2026-12-09",
+   "alteracoes": 3,
+   "carga_inicial": false
+  },
+  {
    "data": "2026-12-08 18:57",
    "painel": "2026-12-07",
    "alteracoes": 0,
@@ -146,6 +152,39 @@
   }
  ],
  "eventos": [
+  {
+   "data": "2026-12-11 00:35",
+   "painel": "2026-12-09",
+   "edital": "Mais Inovação - Transição Energética - 2",
+   "ref": "4098/26",
+   "cnpj": "59.356.366/0001-40",
+   "proponente": "RISEON LTDA",
+   "tipo": "Mudança de fase",
+   "de": "Habilitação",
+   "para": "Análise de Mérito"
+  },
+  {
+   "data": "2026-12-11 00:35",
+   "painel": "2026-12-09",
+   "edital": "Mais Inovação - Transição Energética - 2",
+   "ref": "4439/26",
+   "cnpj": "10.492.453/0001-36",
+   "proponente": "Newo Oleo e Gas LTDA",
+   "tipo": "Mudança de fase",
+   "de": "Habilitação",
+   "para": "Análise de Mérito"
+  },
+  {
+   "data": "2026-12-11 00:35",
+   "painel": "2026-12-09",
+   "edital": "Mais Inovação - Transição Energética - 2",
+   "ref": "4543/26",
+   "cnpj": "08.022.237/0001-85",
+   "proponente": "Ecossis soluções ambientais",
+   "tipo": "Mudança de fase",
+   "de": "Habilitação",
+   "para": "Análise de Mérito"
+  },
   {
    "data": "2026-12-05 15:48",
    "painel": "2026-12-04",
