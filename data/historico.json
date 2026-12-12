@@ -1,5 +1,101 @@
 [
  {
+  "data": "2026-12-12 00:26",
+  "painel": "2026-12-10",
+  "editais": {
+   "Cooperamais Brasil - Empresas": {
+    "orcamento_total": 120000000.0,
+    "valor_aprovado": 0,
+    "orcamento_disponivel": 120000000.0,
+    "aprovados": 0,
+    "nao_aprovados": 1,
+    "em_analise": 8,
+    "demanda_em_analise": 60070178.6
+   },
+   "Mais Inovação - Base Industrial de Defesa - 2": {
+    "orcamento_total": 600000000.0,
+    "valor_aprovado": 433038299.62,
+    "orcamento_disponivel": 166961700.38,
+    "aprovados": 13,
+    "nao_aprovados": 42,
+    "em_analise": 49,
+    "demanda_em_analise": 765427277.25
+   },
+   "Mais Inovação - Cadeias Agroindustriais Sustentáveis - 2": {
+    "orcamento_total": 450000000.0,
+    "valor_aprovado": 290008326.71,
+    "orcamento_disponivel": 159991673.29,
+    "aprovados": 29,
+    "nao_aprovados": 122,
+    "em_analise": 409,
+    "demanda_em_analise": 4108752389.15
+   },
+   "Mais Inovação - Economia Circular e Cidades Sustentáveis - 2": {
+    "orcamento_total": 250000000.0,
+    "valor_aprovado": 130415734.87,
+    "orcamento_disponivel": 119584265.13,
+    "aprovados": 18,
+    "nao_aprovados": 88,
+    "em_analise": 357,
+    "demanda_em_analise": 3188586282.91
+   },
+   "Mais Inovação - Mobilidade Sustentável - 2": {
+    "orcamento_total": 203800000.0,
+    "valor_aprovado": 110335895.63,
+    "orcamento_disponivel": 93464104.37,
+    "aprovados": 13,
+    "nao_aprovados": 58,
+    "em_analise": 123,
+    "demanda_em_analise": 1064442214.02
+   },
+   "Mais Inovação - Saúde / Empresas - 2": {
+    "orcamento_total": 300000000.0,
+    "valor_aprovado": 219741585.24,
+    "orcamento_disponivel": 80258414.76,
+    "aprovados": 23,
+    "nao_aprovados": 119,
+    "em_analise": 168,
+    "demanda_em_analise": 1448315633.71
+   },
+   "Mais Inovação - Semicondutores - 2": {
+    "orcamento_total": 100000000.0,
+    "valor_aprovado": 33250800.0,
+    "orcamento_disponivel": 66749200.0,
+    "aprovados": 1,
+    "nao_aprovados": 12,
+    "em_analise": 43,
+    "demanda_em_analise": 550417194.46
+   },
+   "Mais Inovação - Tecnologias Digitais - 2": {
+    "orcamento_total": 300000000.0,
+    "valor_aprovado": 158191048.59,
+    "orcamento_disponivel": 141808951.41,
+    "aprovados": 16,
+    "nao_aprovados": 91,
+    "em_analise": 706,
+    "demanda_em_analise": 6854732693.82
+   },
+   "Mais Inovação - Transformação Mineral - 2": {
+    "orcamento_total": 500000000.0,
+    "valor_aprovado": 153106447.56,
+    "orcamento_disponivel": 346893552.44,
+    "aprovados": 12,
+    "nao_aprovados": 41,
+    "em_analise": 186,
+    "demanda_em_analise": 2315859701.69
+   },
+   "Mais Inovação - Transição Energética - 2": {
+    "orcamento_total": 514000000.0,
+    "valor_aprovado": 253735309.27,
+    "orcamento_disponivel": 260264690.73,
+    "aprovados": 20,
+    "nao_aprovados": 178,
+    "em_analise": 219,
+    "demanda_em_analise": 3181899295.87
+   }
+  }
+ },
+ {
   "data": "2026-12-11 00:35",
   "painel": "2026-12-09",
   "editais": {
