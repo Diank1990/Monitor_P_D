@@ -1,6 +1,12 @@
 {
  "execucoes": [
   {
+   "data": "2026-12-12 23:02",
+   "painel": "2026-12-11",
+   "alteracoes": 6,
+   "carga_inicial": false
+  },
+  {
    "data": "2026-12-12 00:26",
    "painel": "2026-12-10",
    "alteracoes": 1174,
@@ -158,6 +164,72 @@
   }
  ],
  "eventos": [
+  {
+   "data": "2026-12-12 23:02",
+   "painel": "2026-12-11",
+   "edital": "Cooperamais Brasil - Empresas",
+   "ref": "#2469226",
+   "cnpj": "39.730.667/0001-85",
+   "proponente": "AGRIPLANT INOVAÇÃO RURAL E SERVIÇOS LTDA",
+   "tipo": "Incluída no painel",
+   "de": null,
+   "para": "Em análise (Habilitação)"
+  },
+  {
+   "data": "2026-12-12 23:02",
+   "painel": "2026-12-11",
+   "edital": "Cooperamais Brasil - Empresas",
+   "ref": "5302/26",
+   "cnpj": "22.173.881/0001-85",
+   "proponente": "CENGECT CENTRO TECNOLÓGICO LTDA",
+   "tipo": "Mudança de fase",
+   "de": "Habilitação",
+   "para": "Análise de Mérito"
+  },
+  {
+   "data": "2026-12-12 23:02",
+   "painel": "2026-12-11",
+   "edital": "Cooperamais Brasil - Empresas",
+   "ref": "5303/26",
+   "cnpj": "17.260.295/0001-38",
+   "proponente": "Tecnofrutt Máquinas e Implementos Agrícolas Ltda",
+   "tipo": "Mudança de fase",
+   "de": "Habilitação",
+   "para": "Análise de Mérito"
+  },
+  {
+   "data": "2026-12-12 23:02",
+   "painel": "2026-12-11",
+   "edital": "Mais Inovação - Transição Energética - 2",
+   "ref": "4521/26",
+   "cnpj": "50.164.915/0001-00",
+   "proponente": "BDM CORPORACOES LTDA",
+   "tipo": "Mudança de fase",
+   "de": "Habilitação",
+   "para": "Análise de Mérito"
+  },
+  {
+   "data": "2026-12-12 23:02",
+   "painel": "2026-12-11",
+   "edital": "Mais Inovação - Transição Energética - 2",
+   "ref": "4522/26",
+   "cnpj": "59.224.630/0001-92",
+   "proponente": "CUBE ENERGY LTDA",
+   "tipo": "Mudança de fase",
+   "de": "Habilitação",
+   "para": "Análise de Mérito"
+  },
+  {
+   "data": "2026-12-12 23:02",
+   "painel": "2026-12-11",
+   "edital": "Mais Inovação - Transição Energética - 2",
+   "ref": "4523/26",
+   "cnpj": "03.271.499/0001-60",
+   "proponente": "MODELAÇÃO E FERRAMENTARIA WALBERT LTDA",
+   "tipo": "Mudança de fase",
+   "de": "Habilitação",
+   "para": "Análise de Mérito"
+  },
   {
    "data": "2026-12-12 00:26",
    "painel": "2026-12-10",

@@ -1,5 +1,5 @@
 {
- "painel_atualizado_em": "2026-12-10",
+ "painel_atualizado_em": "2026-12-11",
  "editais": {
   "Cooperamais Brasil - Empresas": {
    "titulo": "Finep Cooperamais Brasil Tecnologias – Empresas",
@@ -108,7 +108,7 @@
    "uf": "RS",
    "situacao": "Em análise",
    "status": "Em análise",
-   "fase": "Habilitação",
+   "fase": "Análise de Mérito",
    "valor_aprovado": null,
    "valor_solicitado": 6665000.0,
    "resumo": null
@@ -122,7 +122,7 @@
    "uf": "RS",
    "situacao": "Em análise",
    "status": "Em análise",
-   "fase": "Habilitação",
+   "fase": "Análise de Mérito",
    "valor_aprovado": null,
    "valor_solicitado": 8261829.04,
    "resumo": null
@@ -162,6 +162,20 @@
    "proponente": "Agropecuária Dal Ros Ltda",
    "linha": "Desenvolvimento de sistemas de processamento e beneficiamento de produtos agrícolas",
    "uf": "RS",
+   "situacao": "Em análise",
+   "status": "ENVIADO",
+   "fase": "Habilitação",
+   "valor_aprovado": null,
+   "valor_solicitado": null,
+   "resumo": null
+  },
+  {
+   "edital": "Cooperamais Brasil - Empresas",
+   "ref": "#2469226",
+   "cnpj": "39.730.667/0001-85",
+   "proponente": "AGRIPLANT INOVAÇÃO RURAL E SERVIÇOS LTDA",
+   "linha": "Desenvolvimento de sistemas de processamento e beneficiamento de produtos agrícolas",
+   "uf": "BA",
    "situacao": "Em análise",
    "status": "ENVIADO",
    "fase": "Habilitação",
@@ -43676,7 +43690,7 @@
    "uf": "RJ",
    "situacao": "Em análise",
    "status": "Em análise",
-   "fase": "Habilitação",
+   "fase": "Análise de Mérito",
    "valor_aprovado": null,
    "valor_solicitado": 22612915.88,
    "resumo": null
@@ -43690,7 +43704,7 @@
    "uf": "SP",
    "situacao": "Em análise",
    "status": "Em análise",
-   "fase": "Habilitação",
+   "fase": "Análise de Mérito",
    "valor_aprovado": null,
    "valor_solicitado": 5630974.32,
    "resumo": null
@@ -43704,7 +43718,7 @@
    "uf": "SC",
    "situacao": "Em análise",
    "status": "Em análise",
-   "fase": "Habilitação",
+   "fase": "Análise de Mérito",
    "valor_aprovado": null,
    "valor_solicitado": 41522250.16,
    "resumo": null
@@ -44354,5 +44368,5 @@
    "resumo": null
   }
  ],
- "coletado_em": "2026-12-12 00:26"
+ "coletado_em": "2026-12-12 23:02"
 }
