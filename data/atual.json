@@ -1,5 +1,5 @@
 {
- "painel_atualizado_em": "2026-12-13",
+ "painel_atualizado_em": "2026-12-15",
  "editais": {
   "Cooperamais Brasil - Empresas": {
    "titulo": "Finep Cooperamais Brasil Tecnologias – Empresas",
@@ -125,6 +125,20 @@
    "fase": "Análise de Mérito",
    "valor_aprovado": null,
    "valor_solicitado": 8261829.04,
+   "resumo": null
+  },
+  {
+   "edital": "Cooperamais Brasil - Empresas",
+   "ref": "#2322928",
+   "cnpj": "02.519.722/0001-82",
+   "proponente": "Fagundes Apiai Ltda",
+   "linha": "Desenvolvimento de Trator de pequeno porte, implementos agrícolas compatíveis e nacionalização de peças e sistemas",
+   "uf": "SP",
+   "situacao": "Em análise",
+   "status": "ENVIADO",
+   "fase": "Habilitação",
+   "valor_aprovado": null,
+   "valor_solicitado": null,
    "resumo": null
   },
   {
@@ -4063,20 +4077,6 @@
   },
   {
    "edital": "Mais Inovação - Cadeias Agroindustriais Sustentáveis - 2",
-   "ref": "#1381228",
-   "cnpj": "07.220.874/0001-01",
-   "proponente": "Companhia de Alimentos do Nordeste CIALNE",
-   "linha": "Linha Temática I – P,D&I para aumento da produtividade agrícola e segurança alimentar nacionais",
-   "uf": "CE",
-   "situacao": "Em análise",
-   "status": "ENVIADO",
-   "fase": "Habilitação",
-   "valor_aprovado": null,
-   "valor_solicitado": 16511685.0,
-   "resumo": null
-  },
-  {
-   "edital": "Mais Inovação - Cadeias Agroindustriais Sustentáveis - 2",
    "ref": "#1382214",
    "cnpj": "04.431.563/0001-95",
    "proponente": "Vinhedos da Quinta Ltda",
@@ -4157,20 +4157,6 @@
    "fase": "Habilitação",
    "valor_aprovado": null,
    "valor_solicitado": 5035000.0,
-   "resumo": null
-  },
-  {
-   "edital": "Mais Inovação - Cadeias Agroindustriais Sustentáveis - 2",
-   "ref": "#1434699",
-   "cnpj": "11.799.539/0001-79",
-   "proponente": "Maná Alimentos Agroindústria LTDA",
-   "linha": "Linha Temática I – P,D&I para aumento da produtividade agrícola e segurança alimentar nacionais",
-   "uf": "PE",
-   "situacao": "Em análise",
-   "status": "ENVIADO",
-   "fase": "Habilitação",
-   "valor_aprovado": null,
-   "valor_solicitado": 8979832.03,
    "resumo": null
   },
   {
@@ -4259,34 +4245,6 @@
   },
   {
    "edital": "Mais Inovação - Cadeias Agroindustriais Sustentáveis - 2",
-   "ref": "#1460390",
-   "cnpj": "37.914.643/0001-50",
-   "proponente": "DAMINE TECNOLOGIA LTDA",
-   "linha": "Linha Temática I – P,D&I para aumento da produtividade agrícola e segurança alimentar nacionais",
-   "uf": "MS",
-   "situacao": "Em análise",
-   "status": "ENVIADO",
-   "fase": "Habilitação",
-   "valor_aprovado": null,
-   "valor_solicitado": 5638916.48,
-   "resumo": null
-  },
-  {
-   "edital": "Mais Inovação - Cadeias Agroindustriais Sustentáveis - 2",
-   "ref": "#1462417",
-   "cnpj": "28.660.479/0001-01",
-   "proponente": "OCTOPASS TECH SOLUTIONS LTDA",
-   "linha": "Linha Temática I – P,D&I para aumento da produtividade agrícola e segurança alimentar nacionais",
-   "uf": "PA",
-   "situacao": "Em análise",
-   "status": "ENVIADO",
-   "fase": "Habilitação",
-   "valor_aprovado": null,
-   "valor_solicitado": 5667547.0,
-   "resumo": null
-  },
-  {
-   "edital": "Mais Inovação - Cadeias Agroindustriais Sustentáveis - 2",
    "ref": "#1467509",
    "cnpj": "47.540.055/0001-58",
    "proponente": "FS Soluções Criativas ltda",
@@ -4353,20 +4311,6 @@
    "fase": "Habilitação",
    "valor_aprovado": null,
    "valor_solicitado": 11187807.6,
-   "resumo": null
-  },
-  {
-   "edital": "Mais Inovação - Cadeias Agroindustriais Sustentáveis - 2",
-   "ref": "#1498026",
-   "cnpj": "10.358.122/0001-08",
-   "proponente": "BIOASSU BIOINDUSTRIA INTEGRADA LTDA",
-   "linha": "Linha Temática I – P,D&I para aumento da produtividade agrícola e segurança alimentar nacionais",
-   "uf": "MA",
-   "situacao": "Em análise",
-   "status": "ENVIADO",
-   "fase": "Habilitação",
-   "valor_aprovado": null,
-   "valor_solicitado": 6241305.63,
    "resumo": null
   },
   {
@@ -4479,20 +4423,6 @@
    "fase": "Habilitação",
    "valor_aprovado": null,
    "valor_solicitado": 16457781.56,
-   "resumo": null
-  },
-  {
-   "edital": "Mais Inovação - Cadeias Agroindustriais Sustentáveis - 2",
-   "ref": "#1596448",
-   "cnpj": "46.793.103/0001-57",
-   "proponente": "Bious Ltda",
-   "linha": "Linha Temática I – P,D&I para aumento da produtividade agrícola e segurança alimentar nacionais",
-   "uf": "GO",
-   "situacao": "Em análise",
-   "status": "ENVIADO",
-   "fase": "Habilitação",
-   "valor_aprovado": null,
-   "valor_solicitado": 9500000.0,
    "resumo": null
   },
   {
@@ -4749,20 +4679,6 @@
   },
   {
    "edital": "Mais Inovação - Cadeias Agroindustriais Sustentáveis - 2",
-   "ref": "#1719058",
-   "cnpj": "25.071.206/0002-14",
-   "proponente": "EXCELLENCE INDUSTRIA E COMERCIO DE PRODUTOS BIOLOGICOS LTDA",
-   "linha": "Linha Temática I – P,D&I para aumento da produtividade agrícola e segurança alimentar nacionais",
-   "uf": "GO",
-   "situacao": "Em análise",
-   "status": "ENVIADO",
-   "fase": "Habilitação",
-   "valor_aprovado": null,
-   "valor_solicitado": 10180336.0,
-   "resumo": null
-  },
-  {
-   "edital": "Mais Inovação - Cadeias Agroindustriais Sustentáveis - 2",
    "ref": "#1730425",
    "cnpj": "19.373.237/0001-46",
    "proponente": "ETSYS Indústria e Tecnologia em Sistemas Ltda",
@@ -4801,20 +4717,6 @@
    "fase": "Habilitação",
    "valor_aprovado": null,
    "valor_solicitado": 7300000.0,
-   "resumo": null
-  },
-  {
-   "edital": "Mais Inovação - Cadeias Agroindustriais Sustentáveis - 2",
-   "ref": "#1735963",
-   "cnpj": "18.393.441/0001-66",
-   "proponente": "A.R.BELO LTDA",
-   "linha": "Linha Temática II - Sustentabilidade do agronegócio brasileiro: Nacionalização de máquinas e equipamentos",
-   "uf": "AM",
-   "situacao": "Em análise",
-   "status": "ENVIADO",
-   "fase": "Habilitação",
-   "valor_aprovado": null,
-   "valor_solicitado": 18470734.93,
    "resumo": null
   },
   {
@@ -5071,20 +4973,6 @@
   },
   {
    "edital": "Mais Inovação - Cadeias Agroindustriais Sustentáveis - 2",
-   "ref": "#1824019",
-   "cnpj": "34.648.322/0001-63",
-   "proponente": "ROKIHFER SERVICOS DE IMAGEM SATELITE E PROCESSAMENTO DE DADOS LTDA",
-   "linha": "Linha Temática I – P,D&I para aumento da produtividade agrícola e segurança alimentar nacionais",
-   "uf": "GO",
-   "situacao": "Em análise",
-   "status": "ENVIADO",
-   "fase": "Habilitação",
-   "valor_aprovado": null,
-   "valor_solicitado": 7647256.0,
-   "resumo": null
-  },
-  {
-   "edital": "Mais Inovação - Cadeias Agroindustriais Sustentáveis - 2",
    "ref": "#1824904",
    "cnpj": "94.913.050/0001-03",
    "proponente": "MIGLIA MOTORES ELETRICOS LTDA",
@@ -5109,20 +4997,6 @@
    "fase": "Habilitação",
    "valor_aprovado": null,
    "valor_solicitado": 11541537.0,
-   "resumo": null
-  },
-  {
-   "edital": "Mais Inovação - Cadeias Agroindustriais Sustentáveis - 2",
-   "ref": "#1826295",
-   "cnpj": "47.067.320/0001-22",
-   "proponente": "HILARY GIN COMERCIO DE BEBIDAS LTDA",
-   "linha": "Linha Temática III – Pesquisa, Desenvolvimento e Inovação em Alimentos",
-   "uf": "AM",
-   "situacao": "Em análise",
-   "status": "ENVIADO",
-   "fase": "Habilitação",
-   "valor_aprovado": null,
-   "valor_solicitado": 5038234.45,
    "resumo": null
   },
   {
@@ -5323,20 +5197,6 @@
   },
   {
    "edital": "Mais Inovação - Cadeias Agroindustriais Sustentáveis - 2",
-   "ref": "#1848122",
-   "cnpj": "29.909.095/0001-42",
-   "proponente": "A1 SOLUÇÕES PARA GERAÇÃO DE ENERGIA LTDA.",
-   "linha": "Linha Temática I – P,D&I para aumento da produtividade agrícola e segurança alimentar nacionais",
-   "uf": "MT",
-   "situacao": "Em análise",
-   "status": "ENVIADO",
-   "fase": "Habilitação",
-   "valor_aprovado": null,
-   "valor_solicitado": 7200138.92,
-   "resumo": null
-  },
-  {
-   "edital": "Mais Inovação - Cadeias Agroindustriais Sustentáveis - 2",
    "ref": "#1851695",
    "cnpj": "09.238.335/0001-17",
    "proponente": "Cema Industria e Comércio de Produtos Biológicos LTDA",
@@ -5347,20 +5207,6 @@
    "fase": "Habilitação",
    "valor_aprovado": null,
    "valor_solicitado": 11650572.17,
-   "resumo": null
-  },
-  {
-   "edital": "Mais Inovação - Cadeias Agroindustriais Sustentáveis - 2",
-   "ref": "#1851873",
-   "cnpj": "23.496.940/0001-19",
-   "proponente": "TECHOME SERVICOS LTDA",
-   "linha": "Linha Temática I – P,D&I para aumento da produtividade agrícola e segurança alimentar nacionais",
-   "uf": "PE",
-   "situacao": "Em análise",
-   "status": "ENVIADO",
-   "fase": "Habilitação",
-   "valor_aprovado": null,
-   "valor_solicitado": 7495915.0,
    "resumo": null
   },
   {
@@ -5561,20 +5407,6 @@
   },
   {
    "edital": "Mais Inovação - Cadeias Agroindustriais Sustentáveis - 2",
-   "ref": "#1884695",
-   "cnpj": "26.795.119/0001-91",
-   "proponente": "NUTRIVI REPRESENTAÇÃO, IMPORTAÇÃO E COMÉRCIO LTDA",
-   "linha": "Linha Temática III – Pesquisa, Desenvolvimento e Inovação em Alimentos",
-   "uf": "BA",
-   "situacao": "Em análise",
-   "status": "ENVIADO",
-   "fase": "Habilitação",
-   "valor_aprovado": null,
-   "valor_solicitado": 10163826.96,
-   "resumo": null
-  },
-  {
-   "edital": "Mais Inovação - Cadeias Agroindustriais Sustentáveis - 2",
    "ref": "#1885695",
    "cnpj": "07.736.144/0001-50",
    "proponente": "Falker Automação Agrícola Ltda.",
@@ -5753,20 +5585,6 @@
    "fase": "Habilitação",
    "valor_aprovado": null,
    "valor_solicitado": 9739093.38,
-   "resumo": null
-  },
-  {
-   "edital": "Mais Inovação - Cadeias Agroindustriais Sustentáveis - 2",
-   "ref": "#1948623",
-   "cnpj": "57.863.832/0001-59",
-   "proponente": "KATU AGRICULTURA DE PROCESSOS LTDA",
-   "linha": "Linha Temática I – P,D&I para aumento da produtividade agrícola e segurança alimentar nacionais",
-   "uf": "GO",
-   "situacao": "Em análise",
-   "status": "ENVIADO",
-   "fase": "Habilitação",
-   "valor_aprovado": null,
-   "valor_solicitado": 8616559.56,
    "resumo": null
   },
   {
@@ -6037,20 +5855,6 @@
   },
   {
    "edital": "Mais Inovação - Cadeias Agroindustriais Sustentáveis - 2",
-   "ref": "#2032656",
-   "cnpj": "67.081.157/0001-60",
-   "proponente": "Nooq Nutrition Brasil Ltda",
-   "linha": "Linha Temática III – Pesquisa, Desenvolvimento e Inovação em Alimentos",
-   "uf": "CE",
-   "situacao": "Em análise",
-   "status": "ENVIADO",
-   "fase": "Habilitação",
-   "valor_aprovado": null,
-   "valor_solicitado": 15032678.05,
-   "resumo": null
-  },
-  {
-   "edital": "Mais Inovação - Cadeias Agroindustriais Sustentáveis - 2",
    "ref": "#2033353",
    "cnpj": "12.081.776/0001-62",
    "proponente": "SOLCERA DO BRASIL MATERIAIS AVANCADOS LTDA",
@@ -6103,20 +5907,6 @@
    "fase": "Habilitação",
    "valor_aprovado": null,
    "valor_solicitado": 10826863.37,
-   "resumo": null
-  },
-  {
-   "edital": "Mais Inovação - Cadeias Agroindustriais Sustentáveis - 2",
-   "ref": "#2049355",
-   "cnpj": "33.914.243/0001-94",
-   "proponente": "HUMBERTO MIRANDA OLIVEIRA LTDA",
-   "linha": "Linha Temática I – P,D&I para aumento da produtividade agrícola e segurança alimentar nacionais",
-   "uf": "BA",
-   "situacao": "Em análise",
-   "status": "ENVIADO",
-   "fase": "Habilitação",
-   "valor_aprovado": null,
-   "valor_solicitado": 20544145.09,
    "resumo": null
   },
   {
@@ -6215,20 +6005,6 @@
    "fase": "Habilitação",
    "valor_aprovado": null,
    "valor_solicitado": 5800000.0,
-   "resumo": null
-  },
-  {
-   "edital": "Mais Inovação - Cadeias Agroindustriais Sustentáveis - 2",
-   "ref": "#2097853",
-   "cnpj": "38.112.676/0001-40",
-   "proponente": "Microciclo Biotecnologia Ltda",
-   "linha": "Linha Temática I – P,D&I para aumento da produtividade agrícola e segurança alimentar nacionais",
-   "uf": "RN",
-   "situacao": "Em análise",
-   "status": "ENVIADO",
-   "fase": "Habilitação",
-   "valor_aprovado": null,
-   "valor_solicitado": 5122118.43,
    "resumo": null
   },
   {
@@ -6415,34 +6191,6 @@
   },
   {
    "edital": "Mais Inovação - Cadeias Agroindustriais Sustentáveis - 2",
-   "ref": "#2134838",
-   "cnpj": "18.448.771/0001-01",
-   "proponente": "NICEPLANET APOIO ADMINISTRATIVO LTDA",
-   "linha": "Linha Temática I – P,D&I para aumento da produtividade agrícola e segurança alimentar nacionais",
-   "uf": "TO",
-   "situacao": "Em análise",
-   "status": "ENVIADO",
-   "fase": "Habilitação",
-   "valor_aprovado": null,
-   "valor_solicitado": 7535895.72,
-   "resumo": null
-  },
-  {
-   "edital": "Mais Inovação - Cadeias Agroindustriais Sustentáveis - 2",
-   "ref": "#2134855",
-   "cnpj": "44.389.173/0001-19",
-   "proponente": "MOVE GOURMET LTDA",
-   "linha": "Linha Temática III – Pesquisa, Desenvolvimento e Inovação em Alimentos",
-   "uf": "BA",
-   "situacao": "Em análise",
-   "status": "ENVIADO",
-   "fase": "Habilitação",
-   "valor_aprovado": null,
-   "valor_solicitado": 8489480.0,
-   "resumo": null
-  },
-  {
-   "edital": "Mais Inovação - Cadeias Agroindustriais Sustentáveis - 2",
    "ref": "#2135510",
    "cnpj": "06.099.082/0001-50",
    "proponente": "CONSBRITA CONSTRUTORA DE OBRAS",
@@ -6453,20 +6201,6 @@
    "fase": "Habilitação",
    "valor_aprovado": null,
    "valor_solicitado": 13451608.8,
-   "resumo": null
-  },
-  {
-   "edital": "Mais Inovação - Cadeias Agroindustriais Sustentáveis - 2",
-   "ref": "#2138613",
-   "cnpj": "53.092.147/0001-15",
-   "proponente": "AGPLANT BIOPRODUTOS LTDA",
-   "linha": "Linha Temática I – P,D&I para aumento da produtividade agrícola e segurança alimentar nacionais",
-   "uf": "TO",
-   "situacao": "Em análise",
-   "status": "ENVIADO",
-   "fase": "Habilitação",
-   "valor_aprovado": null,
-   "valor_solicitado": 5681000.0,
    "resumo": null
   },
   {
@@ -6495,20 +6229,6 @@
    "fase": "Habilitação",
    "valor_aprovado": null,
    "valor_solicitado": 6230000.0,
-   "resumo": null
-  },
-  {
-   "edital": "Mais Inovação - Cadeias Agroindustriais Sustentáveis - 2",
-   "ref": "#2141937",
-   "cnpj": "35.364.212/0001-32",
-   "proponente": "INSTITUTO AMAZONIA DE PESQUISA E DESENVOLVIMENTO EXPERIMENTAL EM CIENCIAS FISICAS E NATURAIS LTDA",
-   "linha": "Linha Temática III – Pesquisa, Desenvolvimento e Inovação em Alimentos",
-   "uf": "TO",
-   "situacao": "Em análise",
-   "status": "ENVIADO",
-   "fase": "Habilitação",
-   "valor_aprovado": null,
-   "valor_solicitado": 5500000.0,
    "resumo": null
   },
   {
@@ -6593,34 +6313,6 @@
    "fase": "Habilitação",
    "valor_aprovado": null,
    "valor_solicitado": 6214660.56,
-   "resumo": null
-  },
-  {
-   "edital": "Mais Inovação - Cadeias Agroindustriais Sustentáveis - 2",
-   "ref": "#2148996",
-   "cnpj": "63.531.396/0001-13",
-   "proponente": "Granja Moreira Ltda EPP",
-   "linha": "Linha Temática II - Sustentabilidade do agronegócio brasileiro: Nacionalização de máquinas e equipamentos",
-   "uf": "PI",
-   "situacao": "Em análise",
-   "status": "ENVIADO",
-   "fase": "Habilitação",
-   "valor_aprovado": null,
-   "valor_solicitado": 6300000.0,
-   "resumo": null
-  },
-  {
-   "edital": "Mais Inovação - Cadeias Agroindustriais Sustentáveis - 2",
-   "ref": "#2149318",
-   "cnpj": "25.007.972/0001-39",
-   "proponente": "GABITEC IND. E COM. DE ARTEFATOS DE METAIS LTDA",
-   "linha": "Linha Temática I – P,D&I para aumento da produtividade agrícola e segurança alimentar nacionais",
-   "uf": "GO",
-   "situacao": "Em análise",
-   "status": "ENVIADO",
-   "fase": "Habilitação",
-   "valor_aprovado": null,
-   "valor_solicitado": 33044751.88,
    "resumo": null
   },
   {
@@ -6751,20 +6443,6 @@
   },
   {
    "edital": "Mais Inovação - Cadeias Agroindustriais Sustentáveis - 2",
-   "ref": "#2156162",
-   "cnpj": "29.327.017/0001-30",
-   "proponente": "Sanovita Brasil Industria e Comercio Ltda",
-   "linha": "Linha Temática I – P,D&I para aumento da produtividade agrícola e segurança alimentar nacionais",
-   "uf": "GO",
-   "situacao": "Em análise",
-   "status": "ENVIADO",
-   "fase": "Habilitação",
-   "valor_aprovado": null,
-   "valor_solicitado": 24731207.31,
-   "resumo": null
-  },
-  {
-   "edital": "Mais Inovação - Cadeias Agroindustriais Sustentáveis - 2",
    "ref": "#2156920",
    "cnpj": "29.148.670/0001-31",
    "proponente": "ACMETEC - ACIONAMENTOS, MECANISMOS E TECNOLOGIA LTDA",
@@ -6789,48 +6467,6 @@
    "fase": "Habilitação",
    "valor_aprovado": null,
    "valor_solicitado": 24080357.76,
-   "resumo": null
-  },
-  {
-   "edital": "Mais Inovação - Cadeias Agroindustriais Sustentáveis - 2",
-   "ref": "#2158173",
-   "cnpj": "02.089.969/0001-06",
-   "proponente": "Laticinios Bela Vista S.A.",
-   "linha": "Linha Temática III – Pesquisa, Desenvolvimento e Inovação em Alimentos",
-   "uf": "GO",
-   "situacao": "Em análise",
-   "status": "ENVIADO",
-   "fase": "Habilitação",
-   "valor_aprovado": null,
-   "valor_solicitado": 23900376.16,
-   "resumo": null
-  },
-  {
-   "edital": "Mais Inovação - Cadeias Agroindustriais Sustentáveis - 2",
-   "ref": "#2159003",
-   "cnpj": "48.803.610/0001-50",
-   "proponente": "GEO IA - SERVIÇOS EM TECNOLOGIA DA INFORMAÇÃO LTDA",
-   "linha": "Linha Temática I – P,D&I para aumento da produtividade agrícola e segurança alimentar nacionais",
-   "uf": "MS",
-   "situacao": "Em análise",
-   "status": "ENVIADO",
-   "fase": "Habilitação",
-   "valor_aprovado": null,
-   "valor_solicitado": 5045138.4,
-   "resumo": null
-  },
-  {
-   "edital": "Mais Inovação - Cadeias Agroindustriais Sustentáveis - 2",
-   "ref": "#2159860",
-   "cnpj": "33.837.198/0001-11",
-   "proponente": "AMAZONIA AGROFLORESTAL COMERCIALIZACAO DE PRODUTOS AGROFLORESTAIS LTDA",
-   "linha": "Linha Temática I – P,D&I para aumento da produtividade agrícola e segurança alimentar nacionais",
-   "uf": "AM",
-   "situacao": "Em análise",
-   "status": "ENVIADO",
-   "fase": "Habilitação",
-   "valor_aprovado": null,
-   "valor_solicitado": 5249989.66,
    "resumo": null
   },
   {
@@ -6863,34 +6499,6 @@
   },
   {
    "edital": "Mais Inovação - Cadeias Agroindustriais Sustentáveis - 2",
-   "ref": "#2161767",
-   "cnpj": "11.839.969/0004-10",
-   "proponente": "Vitale Química LTDA",
-   "linha": "Linha Temática I – P,D&I para aumento da produtividade agrícola e segurança alimentar nacionais",
-   "uf": "MT",
-   "situacao": "Em análise",
-   "status": "ENVIADO",
-   "fase": "Habilitação",
-   "valor_aprovado": null,
-   "valor_solicitado": 6400000.0,
-   "resumo": null
-  },
-  {
-   "edital": "Mais Inovação - Cadeias Agroindustriais Sustentáveis - 2",
-   "ref": "#2162067",
-   "cnpj": "42.899.205/0001-09",
-   "proponente": "ARQUEATEC PESQUISA E DESENVOLVIMENTO CIENTIFICO LTDA",
-   "linha": "Linha Temática IV – Pesquisa e Desenvolvimento em Têxteis Técnicos",
-   "uf": "PE",
-   "situacao": "Em análise",
-   "status": "ENVIADO",
-   "fase": "Habilitação",
-   "valor_aprovado": null,
-   "valor_solicitado": 5649121.6,
-   "resumo": null
-  },
-  {
-   "edital": "Mais Inovação - Cadeias Agroindustriais Sustentáveis - 2",
    "ref": "#2162608",
    "cnpj": "41.183.017/0001-09",
    "proponente": "INSUMOS HIDROSSEMEADURA VERDETEC LTDA",
@@ -6919,48 +6527,6 @@
   },
   {
    "edital": "Mais Inovação - Cadeias Agroindustriais Sustentáveis - 2",
-   "ref": "#2164176",
-   "cnpj": "44.404.120/0001-20",
-   "proponente": "FONCEPI CERAS NATURAIS LTDA",
-   "linha": "Linha Temática I – P,D&I para aumento da produtividade agrícola e segurança alimentar nacionais",
-   "uf": "CE",
-   "situacao": "Em análise",
-   "status": "ENVIADO",
-   "fase": "Habilitação",
-   "valor_aprovado": null,
-   "valor_solicitado": 5022806.4,
-   "resumo": null
-  },
-  {
-   "edital": "Mais Inovação - Cadeias Agroindustriais Sustentáveis - 2",
-   "ref": "#2164900",
-   "cnpj": "20.432.851/0001-10",
-   "proponente": "JETSERV SERVICOS LTDA",
-   "linha": "Linha Temática I – P,D&I para aumento da produtividade agrícola e segurança alimentar nacionais",
-   "uf": "PA",
-   "situacao": "Em análise",
-   "status": "ENVIADO",
-   "fase": "Habilitação",
-   "valor_aprovado": null,
-   "valor_solicitado": 40000000.0,
-   "resumo": null
-  },
-  {
-   "edital": "Mais Inovação - Cadeias Agroindustriais Sustentáveis - 2",
-   "ref": "#2165366",
-   "cnpj": "44.749.580/0001-90",
-   "proponente": "URUPOLPAS COMERCIO DE PRODUTOS ALIMENTICIOS LTDA",
-   "linha": "Linha Temática II - Sustentabilidade do agronegócio brasileiro: Nacionalização de máquinas e equipamentos",
-   "uf": "AM",
-   "situacao": "Em análise",
-   "status": "ENVIADO",
-   "fase": "Habilitação",
-   "valor_aprovado": null,
-   "valor_solicitado": 5000000.0,
-   "resumo": null
-  },
-  {
-   "edital": "Mais Inovação - Cadeias Agroindustriais Sustentáveis - 2",
    "ref": "#2166450",
    "cnpj": "53.409.275/0001-40",
    "proponente": "AGROINDUSTRIAL MACAUBA REAL LTDA",
@@ -6971,20 +6537,6 @@
    "fase": "Habilitação",
    "valor_aprovado": null,
    "valor_solicitado": 13170375.8,
-   "resumo": null
-  },
-  {
-   "edital": "Mais Inovação - Cadeias Agroindustriais Sustentáveis - 2",
-   "ref": "#2168034",
-   "cnpj": "60.528.742/0003-88",
-   "proponente": "Vetoquinol Saúde Animal Ltda",
-   "linha": "Linha Temática I – P,D&I para aumento da produtividade agrícola e segurança alimentar nacionais",
-   "uf": "GO",
-   "situacao": "Em análise",
-   "status": "ENVIADO",
-   "fase": "Habilitação",
-   "valor_aprovado": null,
-   "valor_solicitado": 10966022.9,
    "resumo": null
   },
   {
@@ -7087,20 +6639,6 @@
   },
   {
    "edital": "Mais Inovação - Cadeias Agroindustriais Sustentáveis - 2",
-   "ref": "#2182887",
-   "cnpj": "34.897.193/0001-47",
-   "proponente": "S3CHEM LTDA",
-   "linha": "Linha Temática IV – Pesquisa e Desenvolvimento em Têxteis Técnicos",
-   "uf": "GO",
-   "situacao": "Em análise",
-   "status": "ENVIADO",
-   "fase": "Habilitação",
-   "valor_aprovado": null,
-   "valor_solicitado": 6220729.08,
-   "resumo": null
-  },
-  {
-   "edital": "Mais Inovação - Cadeias Agroindustriais Sustentáveis - 2",
    "ref": "#2184723",
    "cnpj": "48.951.570/0001-93",
    "proponente": "Projectech Engenharia Ltda",
@@ -7129,34 +6667,6 @@
   },
   {
    "edital": "Mais Inovação - Cadeias Agroindustriais Sustentáveis - 2",
-   "ref": "#2187044",
-   "cnpj": "55.230.149/0001-59",
-   "proponente": "WASTECRAFT DESENVOLVIMENTO EXPERIMENTAL EM CIENCIAS FISICAS E NATURAIS LTDA",
-   "linha": "Linha Temática I – P,D&I para aumento da produtividade agrícola e segurança alimentar nacionais",
-   "uf": "AP",
-   "situacao": "Em análise",
-   "status": "ENVIADO",
-   "fase": "Habilitação",
-   "valor_aprovado": null,
-   "valor_solicitado": 37000000.0,
-   "resumo": null
-  },
-  {
-   "edital": "Mais Inovação - Cadeias Agroindustriais Sustentáveis - 2",
-   "ref": "#2187516",
-   "cnpj": "42.354.972/0003-96",
-   "proponente": "Mineradora Concreluz Ltda",
-   "linha": "Linha Temática I – P,D&I para aumento da produtividade agrícola e segurança alimentar nacionais",
-   "uf": "MS",
-   "situacao": "Em análise",
-   "status": "ENVIADO",
-   "fase": "Habilitação",
-   "valor_aprovado": null,
-   "valor_solicitado": 35764966.58,
-   "resumo": null
-  },
-  {
-   "edital": "Mais Inovação - Cadeias Agroindustriais Sustentáveis - 2",
    "ref": "#2189062",
    "cnpj": "03.935.003/0001-05",
    "proponente": "INTELCAV TECNOLOGIAS E CARTOES S.A.",
@@ -7167,48 +6677,6 @@
    "fase": "Habilitação",
    "valor_aprovado": null,
    "valor_solicitado": 5100000.0,
-   "resumo": null
-  },
-  {
-   "edital": "Mais Inovação - Cadeias Agroindustriais Sustentáveis - 2",
-   "ref": "#2189575",
-   "cnpj": "00.057.240/0001-22",
-   "proponente": "CIPLAN CIMENTO PLANALTO S/A",
-   "linha": "Linha Temática I – P,D&I para aumento da produtividade agrícola e segurança alimentar nacionais",
-   "uf": "DF",
-   "situacao": "Em análise",
-   "status": "ENVIADO",
-   "fase": "Habilitação",
-   "valor_aprovado": null,
-   "valor_solicitado": 19603400.29,
-   "resumo": null
-  },
-  {
-   "edital": "Mais Inovação - Cadeias Agroindustriais Sustentáveis - 2",
-   "ref": "#2191087",
-   "cnpj": "00.181.237/0001-16",
-   "proponente": "MULTIBOI NUTRICAO ANIMAL LTDA",
-   "linha": "Linha Temática I – P,D&I para aumento da produtividade agrícola e segurança alimentar nacionais",
-   "uf": "GO",
-   "situacao": "Em análise",
-   "status": "ENVIADO",
-   "fase": "Habilitação",
-   "valor_aprovado": null,
-   "valor_solicitado": 5231494.4,
-   "resumo": null
-  },
-  {
-   "edital": "Mais Inovação - Cadeias Agroindustriais Sustentáveis - 2",
-   "ref": "#2193254",
-   "cnpj": "02.290.657/0001-66",
-   "proponente": "Biodis Industrial LTDA",
-   "linha": "Linha Temática III – Pesquisa, Desenvolvimento e Inovação em Alimentos",
-   "uf": "CE",
-   "situacao": "Em análise",
-   "status": "ENVIADO",
-   "fase": "Habilitação",
-   "valor_aprovado": null,
-   "valor_solicitado": 10495000.0,
    "resumo": null
   },
   {
@@ -7269,48 +6737,6 @@
   },
   {
    "edital": "Mais Inovação - Cadeias Agroindustriais Sustentáveis - 2",
-   "ref": "#2194159",
-   "cnpj": "32.561.035/0001-96",
-   "proponente": "DELTALAB INDUSTRIA COMERCIO E SERVICOS DE REFRIGERACAO LTDA",
-   "linha": "Linha Temática I – P,D&I para aumento da produtividade agrícola e segurança alimentar nacionais",
-   "uf": "PE",
-   "situacao": "Em análise",
-   "status": "ENVIADO",
-   "fase": "Habilitação",
-   "valor_aprovado": null,
-   "valor_solicitado": 14179975.0,
-   "resumo": null
-  },
-  {
-   "edital": "Mais Inovação - Cadeias Agroindustriais Sustentáveis - 2",
-   "ref": "#2194289",
-   "cnpj": "28.429.259/0001-71",
-   "proponente": "EBM BIOENERGIA  LTDA",
-   "linha": "Linha Temática I – P,D&I para aumento da produtividade agrícola e segurança alimentar nacionais",
-   "uf": "GO",
-   "situacao": "Em análise",
-   "status": "ENVIADO",
-   "fase": "Habilitação",
-   "valor_aprovado": null,
-   "valor_solicitado": 24456024.0,
-   "resumo": null
-  },
-  {
-   "edital": "Mais Inovação - Cadeias Agroindustriais Sustentáveis - 2",
-   "ref": "#2195218",
-   "cnpj": "38.339.005/0001-16",
-   "proponente": "ARGO SOLUCOES TECNOLOGICAS LTDA",
-   "linha": "Linha Temática I – P,D&I para aumento da produtividade agrícola e segurança alimentar nacionais",
-   "uf": "CE",
-   "situacao": "Em análise",
-   "status": "ENVIADO",
-   "fase": "Habilitação",
-   "valor_aprovado": null,
-   "valor_solicitado": 5009519.19,
-   "resumo": null
-  },
-  {
-   "edital": "Mais Inovação - Cadeias Agroindustriais Sustentáveis - 2",
    "ref": "#2195244",
    "cnpj": "02.540.196/0001-32",
    "proponente": "AMV - INDUSTRIA DE MAQUINAS E EQUIPAMENTOS LTDA",
@@ -7367,34 +6793,6 @@
   },
   {
    "edital": "Mais Inovação - Cadeias Agroindustriais Sustentáveis - 2",
-   "ref": "#2197379",
-   "cnpj": "36.669.126/0001-09",
-   "proponente": "Nova Agro Agropecuaria LTDA",
-   "linha": "Linha Temática I – P,D&I para aumento da produtividade agrícola e segurança alimentar nacionais",
-   "uf": "CE",
-   "situacao": "Em análise",
-   "status": "ENVIADO",
-   "fase": "Habilitação",
-   "valor_aprovado": null,
-   "valor_solicitado": 15994513.63,
-   "resumo": null
-  },
-  {
-   "edital": "Mais Inovação - Cadeias Agroindustriais Sustentáveis - 2",
-   "ref": "#2197589",
-   "cnpj": "45.424.541/0001-85",
-   "proponente": "ARMAZEM LFB LTDA",
-   "linha": "Linha Temática III – Pesquisa, Desenvolvimento e Inovação em Alimentos",
-   "uf": "TO",
-   "situacao": "Em análise",
-   "status": "ENVIADO",
-   "fase": "Habilitação",
-   "valor_aprovado": null,
-   "valor_solicitado": 5739029.83,
-   "resumo": null
-  },
-  {
-   "edital": "Mais Inovação - Cadeias Agroindustriais Sustentáveis - 2",
    "ref": "#2198948",
    "cnpj": "37.450.767/0001-22",
    "proponente": "Kentô Agronegócio Ltda",
@@ -7405,20 +6803,6 @@
    "fase": "Habilitação",
    "valor_aprovado": null,
    "valor_solicitado": 5007000.0,
-   "resumo": null
-  },
-  {
-   "edital": "Mais Inovação - Cadeias Agroindustriais Sustentáveis - 2",
-   "ref": "#2199501",
-   "cnpj": "42.886.319/0001-06",
-   "proponente": "Mombak Gestora de Recursos Ltda.",
-   "linha": "Linha Temática I – P,D&I para aumento da produtividade agrícola e segurança alimentar nacionais",
-   "uf": "PA",
-   "situacao": "Em análise",
-   "status": "ENVIADO",
-   "fase": "Habilitação",
-   "valor_aprovado": null,
-   "valor_solicitado": 7168590.77,
    "resumo": null
   },
   {
@@ -7549,34 +6933,6 @@
   },
   {
    "edital": "Mais Inovação - Cadeias Agroindustriais Sustentáveis - 2",
-   "ref": "#2203682",
-   "cnpj": "50.076.020/0001-14",
-   "proponente": "SAFECROP INOVACAO E BIOTECNOLOGIA LTDA",
-   "linha": "Linha Temática I – P,D&I para aumento da produtividade agrícola e segurança alimentar nacionais",
-   "uf": "MT",
-   "situacao": "Em análise",
-   "status": "ENVIADO",
-   "fase": "Habilitação",
-   "valor_aprovado": null,
-   "valor_solicitado": 8686440.0,
-   "resumo": null
-  },
-  {
-   "edital": "Mais Inovação - Cadeias Agroindustriais Sustentáveis - 2",
-   "ref": "#2204867",
-   "cnpj": "26.533.244/0001-23",
-   "proponente": "Synergy Solutions Ltda",
-   "linha": "Linha Temática I – P,D&I para aumento da produtividade agrícola e segurança alimentar nacionais",
-   "uf": "MS",
-   "situacao": "Em análise",
-   "status": "ENVIADO",
-   "fase": "Habilitação",
-   "valor_aprovado": null,
-   "valor_solicitado": 9758153.0,
-   "resumo": null
-  },
-  {
-   "edital": "Mais Inovação - Cadeias Agroindustriais Sustentáveis - 2",
    "ref": "#2204925",
    "cnpj": "06.981.381/0001-13",
    "proponente": "CTC - CENTRO DE TECNOLOGIA CANAVIEIRA S.A.",
@@ -7689,20 +7045,6 @@
   },
   {
    "edital": "Mais Inovação - Cadeias Agroindustriais Sustentáveis - 2",
-   "ref": "#2206990",
-   "cnpj": "19.031.125/0001-07",
-   "proponente": "MACOFREN TECNOLOGIAS",
-   "linha": "Linha Temática II - Sustentabilidade do agronegócio brasileiro: Nacionalização de máquinas e equipamentos",
-   "uf": "DF",
-   "situacao": "Em análise",
-   "status": "ENVIADO",
-   "fase": "Habilitação",
-   "valor_aprovado": null,
-   "valor_solicitado": 5017500.0,
-   "resumo": null
-  },
-  {
-   "edital": "Mais Inovação - Cadeias Agroindustriais Sustentáveis - 2",
    "ref": "#2207418",
    "cnpj": "05.463.416/0001-60",
    "proponente": "Labmaq do Brasil Ltda.",
@@ -7717,20 +7059,6 @@
   },
   {
    "edital": "Mais Inovação - Cadeias Agroindustriais Sustentáveis - 2",
-   "ref": "#2209364",
-   "cnpj": "01.564.597/0001-60",
-   "proponente": "FRIGOMIL FRIGORIFICO MIL LTDA",
-   "linha": "Linha Temática II - Sustentabilidade do agronegócio brasileiro: Nacionalização de máquinas e equipamentos",
-   "uf": "RO",
-   "situacao": "Em análise",
-   "status": "ENVIADO",
-   "fase": "Habilitação",
-   "valor_aprovado": null,
-   "valor_solicitado": 24639251.43,
-   "resumo": null
-  },
-  {
-   "edital": "Mais Inovação - Cadeias Agroindustriais Sustentáveis - 2",
    "ref": "#2209548",
    "cnpj": "41.774.237/0001-07",
    "proponente": "PORITEC ALIMENTOS LTDA",
@@ -7741,20 +7069,6 @@
    "fase": "Habilitação",
    "valor_aprovado": null,
    "valor_solicitado": 5700000.0,
-   "resumo": null
-  },
-  {
-   "edital": "Mais Inovação - Cadeias Agroindustriais Sustentáveis - 2",
-   "ref": "#2209583",
-   "cnpj": "57.280.416/0001-28",
-   "proponente": "C.S. BIOFABRICA LTDA",
-   "linha": "Linha Temática I – P,D&I para aumento da produtividade agrícola e segurança alimentar nacionais",
-   "uf": "MT",
-   "situacao": "Em análise",
-   "status": "ENVIADO",
-   "fase": "Habilitação",
-   "valor_aprovado": null,
-   "valor_solicitado": 12007490.75,
    "resumo": null
   },
   {
@@ -7815,34 +7129,6 @@
   },
   {
    "edital": "Mais Inovação - Cadeias Agroindustriais Sustentáveis - 2",
-   "ref": "#2212459",
-   "cnpj": "11.574.961/0001-26",
-   "proponente": "Clivar Reprodução Bovina LTDA",
-   "linha": "Linha Temática I – P,D&I para aumento da produtividade agrícola e segurança alimentar nacionais",
-   "uf": "TO",
-   "situacao": "Em análise",
-   "status": "ENVIADO",
-   "fase": "Habilitação",
-   "valor_aprovado": null,
-   "valor_solicitado": 14560030.2,
-   "resumo": null
-  },
-  {
-   "edital": "Mais Inovação - Cadeias Agroindustriais Sustentáveis - 2",
-   "ref": "#2212502",
-   "cnpj": "01.020.718/0001-02",
-   "proponente": "RURAL TECH COMERCIO E SERVICOS LTDA",
-   "linha": "Linha Temática I – P,D&I para aumento da produtividade agrícola e segurança alimentar nacionais",
-   "uf": "DF",
-   "situacao": "Em análise",
-   "status": "ENVIADO",
-   "fase": "Habilitação",
-   "valor_aprovado": null,
-   "valor_solicitado": 8267823.35,
-   "resumo": null
-  },
-  {
-   "edital": "Mais Inovação - Cadeias Agroindustriais Sustentáveis - 2",
    "ref": "#2213563",
    "cnpj": "18.727.684/0001-93",
    "proponente": "TECH INOVACOES TECNOLOGICAS PARA A AGROPECUARIA S.A.",
@@ -7867,34 +7153,6 @@
    "fase": "Habilitação",
    "valor_aprovado": null,
    "valor_solicitado": 7183714.71,
-   "resumo": null
-  },
-  {
-   "edital": "Mais Inovação - Cadeias Agroindustriais Sustentáveis - 2",
-   "ref": "#2216323",
-   "cnpj": "34.542.943/0002-49",
-   "proponente": "Cacaus Biocosméticos",
-   "linha": "Linha Temática III – Pesquisa, Desenvolvimento e Inovação em Alimentos",
-   "uf": "BA",
-   "situacao": "Em análise",
-   "status": "ENVIADO",
-   "fase": "Habilitação",
-   "valor_aprovado": null,
-   "valor_solicitado": 5194041.02,
-   "resumo": null
-  },
-  {
-   "edital": "Mais Inovação - Cadeias Agroindustriais Sustentáveis - 2",
-   "ref": "#2216599",
-   "cnpj": "60.807.550/0001-49",
-   "proponente": "DEMETER AGRO BIOLOGICOS LTDA",
-   "linha": "Linha Temática I – P,D&I para aumento da produtividade agrícola e segurança alimentar nacionais",
-   "uf": "PE",
-   "situacao": "Em análise",
-   "status": "ENVIADO",
-   "fase": "Habilitação",
-   "valor_aprovado": null,
-   "valor_solicitado": 11365662.86,
    "resumo": null
   },
   {
@@ -7927,20 +7185,6 @@
   },
   {
    "edital": "Mais Inovação - Cadeias Agroindustriais Sustentáveis - 2",
-   "ref": "#2218425",
-   "cnpj": "40.211.550/0001-74",
-   "proponente": "COMPANHIA DE INTELIGENCIA URBANA E SERVICOS S/A",
-   "linha": "Linha Temática I – P,D&I para aumento da produtividade agrícola e segurança alimentar nacionais",
-   "uf": "CE",
-   "situacao": "Em análise",
-   "status": "ENVIADO",
-   "fase": "Habilitação",
-   "valor_aprovado": null,
-   "valor_solicitado": 13734000.0,
-   "resumo": null
-  },
-  {
-   "edital": "Mais Inovação - Cadeias Agroindustriais Sustentáveis - 2",
    "ref": "#2219204",
    "cnpj": "54.180.540/0001-23",
    "proponente": "COWHUB TECNOLOGIA LTDA",
@@ -7951,20 +7195,6 @@
    "fase": "Habilitação",
    "valor_aprovado": null,
    "valor_solicitado": 6735632.0,
-   "resumo": null
-  },
-  {
-   "edital": "Mais Inovação - Cadeias Agroindustriais Sustentáveis - 2",
-   "ref": "#2219875",
-   "cnpj": "04.439.228/0001-33",
-   "proponente": "Tecnoquímica Indústria e Comércio Ltda.",
-   "linha": "Linha Temática III – Pesquisa, Desenvolvimento e Inovação em Alimentos",
-   "uf": "CE",
-   "situacao": "Em análise",
-   "status": "ENVIADO",
-   "fase": "Habilitação",
-   "valor_aprovado": null,
-   "valor_solicitado": 5950000.0,
    "resumo": null
   },
   {
@@ -8035,20 +7265,6 @@
    "fase": "Habilitação",
    "valor_aprovado": null,
    "valor_solicitado": 5502894.0,
-   "resumo": null
-  },
-  {
-   "edital": "Mais Inovação - Cadeias Agroindustriais Sustentáveis - 2",
-   "ref": "#2224133",
-   "cnpj": "17.632.169/0001-67",
-   "proponente": "INDEX AMBIENTAL LTDA",
-   "linha": "Linha Temática I – P,D&I para aumento da produtividade agrícola e segurança alimentar nacionais",
-   "uf": "MA",
-   "situacao": "Em análise",
-   "status": "ENVIADO",
-   "fase": "Habilitação",
-   "valor_aprovado": null,
-   "valor_solicitado": 5046288.74,
    "resumo": null
   },
   {
@@ -8137,20 +7353,6 @@
   },
   {
    "edital": "Mais Inovação - Cadeias Agroindustriais Sustentáveis - 2",
-   "ref": "#2228956",
-   "cnpj": "54.012.269/0001-17",
-   "proponente": "FLOW CONTROL INNOVATION LTDA",
-   "linha": "Linha Temática I – P,D&I para aumento da produtividade agrícola e segurança alimentar nacionais",
-   "uf": "DF",
-   "situacao": "Em análise",
-   "status": "ENVIADO",
-   "fase": "Habilitação",
-   "valor_aprovado": null,
-   "valor_solicitado": 5000000.0,
-   "resumo": null
-  },
-  {
-   "edital": "Mais Inovação - Cadeias Agroindustriais Sustentáveis - 2",
    "ref": "#2229085",
    "cnpj": "44.325.713/0001-09",
    "proponente": "PALLADIUM PARTICIPACOES LTDA",
@@ -8175,20 +7377,6 @@
    "fase": "Habilitação",
    "valor_aprovado": null,
    "valor_solicitado": 13174600.0,
-   "resumo": null
-  },
-  {
-   "edital": "Mais Inovação - Cadeias Agroindustriais Sustentáveis - 2",
-   "ref": "#2229522",
-   "cnpj": "00.181.237/0001-16",
-   "proponente": "MULTIBOI NUTRICAO ANIMAL LTDA",
-   "linha": "Linha Temática I – P,D&I para aumento da produtividade agrícola e segurança alimentar nacionais",
-   "uf": "GO",
-   "situacao": "Em análise",
-   "status": "ENVIADO",
-   "fase": "Habilitação",
-   "valor_aprovado": null,
-   "valor_solicitado": 5065800.0,
    "resumo": null
   },
   {
@@ -8235,20 +7423,6 @@
   },
   {
    "edital": "Mais Inovação - Cadeias Agroindustriais Sustentáveis - 2",
-   "ref": "#2230790",
-   "cnpj": "32.086.306/0001-07",
-   "proponente": "INOVACAU PRODUTOS DERIVADOS DO CACAU LTDA",
-   "linha": "Linha Temática III – Pesquisa, Desenvolvimento e Inovação em Alimentos",
-   "uf": "BA",
-   "situacao": "Em análise",
-   "status": "ENVIADO",
-   "fase": "Habilitação",
-   "valor_aprovado": null,
-   "valor_solicitado": 6337317.97,
-   "resumo": null
-  },
-  {
-   "edital": "Mais Inovação - Cadeias Agroindustriais Sustentáveis - 2",
    "ref": "#2231749",
    "cnpj": "46.254.973/0001-58",
    "proponente": "PROTEINS PROTEINAS ALTERNATIVAS LTDA",
@@ -8273,34 +7447,6 @@
    "fase": "Habilitação",
    "valor_aprovado": null,
    "valor_solicitado": 5700000.0,
-   "resumo": null
-  },
-  {
-   "edital": "Mais Inovação - Cadeias Agroindustriais Sustentáveis - 2",
-   "ref": "#2232949",
-   "cnpj": "04.991.375/0001-11",
-   "proponente": "FUNCIONAL EMPREENDIMENTOS E LOCACOES LTDA",
-   "linha": "Linha Temática IV – Pesquisa e Desenvolvimento em Têxteis Técnicos",
-   "uf": "BA",
-   "situacao": "Em análise",
-   "status": "ENVIADO",
-   "fase": "Habilitação",
-   "valor_aprovado": null,
-   "valor_solicitado": 8566910.0,
-   "resumo": null
-  },
-  {
-   "edital": "Mais Inovação - Cadeias Agroindustriais Sustentáveis - 2",
-   "ref": "#2234550",
-   "cnpj": "07.737.878/0001-53",
-   "proponente": "GALLUS INDÚSTRIA E COMÉRCIO DE ALIMENTOS LTDA",
-   "linha": "Linha Temática I – P,D&I para aumento da produtividade agrícola e segurança alimentar nacionais",
-   "uf": "CE",
-   "situacao": "Em análise",
-   "status": "ENVIADO",
-   "fase": "Habilitação",
-   "valor_aprovado": null,
-   "valor_solicitado": 5196000.0,
    "resumo": null
   },
   {
@@ -8361,20 +7507,6 @@
   },
   {
    "edital": "Mais Inovação - Cadeias Agroindustriais Sustentáveis - 2",
-   "ref": "#2236289",
-   "cnpj": "52.218.683/0001-51",
-   "proponente": "AGROLABIOTEC PRODUTOS E SERVIÇOS PARA O CAMPO LTDA",
-   "linha": "Linha Temática I – P,D&I para aumento da produtividade agrícola e segurança alimentar nacionais",
-   "uf": "GO",
-   "situacao": "Em análise",
-   "status": "ENVIADO",
-   "fase": "Habilitação",
-   "valor_aprovado": null,
-   "valor_solicitado": 5116243.2,
-   "resumo": null
-  },
-  {
-   "edital": "Mais Inovação - Cadeias Agroindustriais Sustentáveis - 2",
    "ref": "#2236430",
    "cnpj": "38.418.574/0001-57",
    "proponente": "T. G. Mudas LTDA",
@@ -8431,20 +7563,6 @@
   },
   {
    "edital": "Mais Inovação - Cadeias Agroindustriais Sustentáveis - 2",
-   "ref": "#2238330",
-   "cnpj": "37.866.100/0001-05",
-   "proponente": "CHAMPION FARMOQUIMICO LTDA",
-   "linha": "Linha Temática I – P,D&I para aumento da produtividade agrícola e segurança alimentar nacionais",
-   "uf": "GO",
-   "situacao": "Em análise",
-   "status": "ENVIADO",
-   "fase": "Habilitação",
-   "valor_aprovado": null,
-   "valor_solicitado": 9871357.44,
-   "resumo": null
-  },
-  {
-   "edital": "Mais Inovação - Cadeias Agroindustriais Sustentáveis - 2",
    "ref": "#2238477",
    "cnpj": "04.099.948/0001-05",
    "proponente": "ABL SYSTEM CONSULTORIA E INFORMATICA LTDA",
@@ -8455,20 +7573,6 @@
    "fase": "Habilitação",
    "valor_aprovado": null,
    "valor_solicitado": 7936032.04,
-   "resumo": null
-  },
-  {
-   "edital": "Mais Inovação - Cadeias Agroindustriais Sustentáveis - 2",
-   "ref": "#2238718",
-   "cnpj": "05.620.585/0001-66",
-   "proponente": "FUSAO LIGAS COMERCIO E INDUSTRIA LTDA",
-   "linha": "Linha Temática I – P,D&I para aumento da produtividade agrícola e segurança alimentar nacionais",
-   "uf": "MA",
-   "situacao": "Em análise",
-   "status": "ENVIADO",
-   "fase": "Habilitação",
-   "valor_aprovado": null,
-   "valor_solicitado": 25000000.0,
    "resumo": null
   },
   {
@@ -8529,20 +7633,6 @@
   },
   {
    "edital": "Mais Inovação - Cadeias Agroindustriais Sustentáveis - 2",
-   "ref": "#2239801",
-   "cnpj": "27.003.991/0001-12",
-   "proponente": "Mix Fruits Comercial Agrícola",
-   "linha": "Linha Temática I – P,D&I para aumento da produtividade agrícola e segurança alimentar nacionais",
-   "uf": "BA",
-   "situacao": "Em análise",
-   "status": "ENVIADO",
-   "fase": "Habilitação",
-   "valor_aprovado": null,
-   "valor_solicitado": 32987480.0,
-   "resumo": null
-  },
-  {
-   "edital": "Mais Inovação - Cadeias Agroindustriais Sustentáveis - 2",
    "ref": "#2239855",
    "cnpj": "01.262.392/0001-20",
    "proponente": "Mr Rabbit´s Farm Ltda",
@@ -8553,20 +7643,6 @@
    "fase": "Habilitação",
    "valor_aprovado": null,
    "valor_solicitado": 6203187.21,
-   "resumo": null
-  },
-  {
-   "edital": "Mais Inovação - Cadeias Agroindustriais Sustentáveis - 2",
-   "ref": "#2240208",
-   "cnpj": "19.514.579/0001-39",
-   "proponente": "INDUSTRIA DE CAL CRUZEIRO LTDA",
-   "linha": "Linha Temática I – P,D&I para aumento da produtividade agrícola e segurança alimentar nacionais",
-   "uf": "MT",
-   "situacao": "Em análise",
-   "status": "ENVIADO",
-   "fase": "Habilitação",
-   "valor_aprovado": null,
-   "valor_solicitado": 11620796.9,
    "resumo": null
   },
   {
@@ -8599,20 +7675,6 @@
   },
   {
    "edital": "Mais Inovação - Cadeias Agroindustriais Sustentáveis - 2",
-   "ref": "#2241675",
-   "cnpj": "35.671.986/0001-06",
-   "proponente": "Neosilos Desenvolvimento de Sistemas Ltda.",
-   "linha": "Linha Temática I – P,D&I para aumento da produtividade agrícola e segurança alimentar nacionais",
-   "uf": "PR",
-   "situacao": "Em análise",
-   "status": "ENVIADO",
-   "fase": "Habilitação",
-   "valor_aprovado": null,
-   "valor_solicitado": 5732060.0,
-   "resumo": null
-  },
-  {
-   "edital": "Mais Inovação - Cadeias Agroindustriais Sustentáveis - 2",
    "ref": "#2242773",
    "cnpj": "12.778.723/0001-03",
    "proponente": "EIRENE INDUSTRIAL S.A",
@@ -8627,20 +7689,6 @@
   },
   {
    "edital": "Mais Inovação - Cadeias Agroindustriais Sustentáveis - 2",
-   "ref": "#2243073",
-   "cnpj": "47.084.898/0001-97",
-   "proponente": "MBF Fertilizantes Ltda",
-   "linha": "Linha Temática I – P,D&I para aumento da produtividade agrícola e segurança alimentar nacionais",
-   "uf": "PI",
-   "situacao": "Em análise",
-   "status": "ENVIADO",
-   "fase": "Habilitação",
-   "valor_aprovado": null,
-   "valor_solicitado": 15272777.5,
-   "resumo": null
-  },
-  {
-   "edital": "Mais Inovação - Cadeias Agroindustriais Sustentáveis - 2",
    "ref": "#2243187",
    "cnpj": "12.388.221/0001-68",
    "proponente": "CHIP INSIDE TECNOLOGIA SA",
@@ -8651,34 +7699,6 @@
    "fase": "Habilitação",
    "valor_aprovado": null,
    "valor_solicitado": 7133350.0,
-   "resumo": null
-  },
-  {
-   "edital": "Mais Inovação - Cadeias Agroindustriais Sustentáveis - 2",
-   "ref": "#2244269",
-   "cnpj": "60.870.749/0001-11",
-   "proponente": "VACA ROXA Tecnologia Ltda",
-   "linha": "Linha Temática I – P,D&I para aumento da produtividade agrícola e segurança alimentar nacionais",
-   "uf": "DF",
-   "situacao": "Em análise",
-   "status": "ENVIADO",
-   "fase": "Habilitação",
-   "valor_aprovado": null,
-   "valor_solicitado": 16383852.0,
-   "resumo": null
-  },
-  {
-   "edital": "Mais Inovação - Cadeias Agroindustriais Sustentáveis - 2",
-   "ref": "#2244928",
-   "cnpj": "37.219.777/0001-51",
-   "proponente": "GETTER SA",
-   "linha": "Linha Temática I – P,D&I para aumento da produtividade agrícola e segurança alimentar nacionais",
-   "uf": "AM",
-   "situacao": "Em análise",
-   "status": "ENVIADO",
-   "fase": "Habilitação",
-   "valor_aprovado": null,
-   "valor_solicitado": 9193682.0,
    "resumo": null
   },
   {
@@ -8809,20 +7829,6 @@
   },
   {
    "edital": "Mais Inovação - Cadeias Agroindustriais Sustentáveis - 2",
-   "ref": "#2250932",
-   "cnpj": "14.361.556/0001-18",
-   "proponente": "AMAZOMEL COMERCIO DE PRODUTOS ALIMENTICIOS LTDA",
-   "linha": "Linha Temática III – Pesquisa, Desenvolvimento e Inovação em Alimentos",
-   "uf": "AM",
-   "situacao": "Em análise",
-   "status": "ENVIADO",
-   "fase": "Habilitação",
-   "valor_aprovado": null,
-   "valor_solicitado": 6860900.0,
-   "resumo": null
-  },
-  {
-   "edital": "Mais Inovação - Cadeias Agroindustriais Sustentáveis - 2",
    "ref": "#2250940",
    "cnpj": "48.831.977/0001-87",
    "proponente": "Gado Pesado LTDA",
@@ -8833,34 +7839,6 @@
    "fase": "Habilitação",
    "valor_aprovado": null,
    "valor_solicitado": 7031940.13,
-   "resumo": null
-  },
-  {
-   "edital": "Mais Inovação - Cadeias Agroindustriais Sustentáveis - 2",
-   "ref": "#2251217",
-   "cnpj": "20.621.257/0001-78",
-   "proponente": "Green Belt Tecnologia LTDA",
-   "linha": "Linha Temática I – P,D&I para aumento da produtividade agrícola e segurança alimentar nacionais",
-   "uf": "GO",
-   "situacao": "Em análise",
-   "status": "ENVIADO",
-   "fase": "Habilitação",
-   "valor_aprovado": null,
-   "valor_solicitado": 8989740.0,
-   "resumo": null
-  },
-  {
-   "edital": "Mais Inovação - Cadeias Agroindustriais Sustentáveis - 2",
-   "ref": "#2251507",
-   "cnpj": "24.039.793/0001-10",
-   "proponente": "EPER ENGENHARIA E ENERGIAS LTDA",
-   "linha": "Linha Temática I – P,D&I para aumento da produtividade agrícola e segurança alimentar nacionais",
-   "uf": "CE",
-   "situacao": "Em análise",
-   "status": "ENVIADO",
-   "fase": "Habilitação",
-   "valor_aprovado": null,
-   "valor_solicitado": 8000000.0,
    "resumo": null
   },
   {
@@ -8889,20 +7867,6 @@
    "fase": "Habilitação",
    "valor_aprovado": null,
    "valor_solicitado": 5000974.56,
-   "resumo": null
-  },
-  {
-   "edital": "Mais Inovação - Cadeias Agroindustriais Sustentáveis - 2",
-   "ref": "#2253125",
-   "cnpj": "39.922.545/0001-90",
-   "proponente": "Bactolac LTDA",
-   "linha": "Linha Temática II - Sustentabilidade do agronegócio brasileiro: Nacionalização de máquinas e equipamentos",
-   "uf": "AP",
-   "situacao": "Em análise",
-   "status": "ENVIADO",
-   "fase": "Habilitação",
-   "valor_aprovado": null,
-   "valor_solicitado": 5428640.0,
    "resumo": null
   },
   {
@@ -8977,34 +7941,6 @@
   },
   {
    "edital": "Mais Inovação - Cadeias Agroindustriais Sustentáveis - 2",
-   "ref": "#2255877",
-   "cnpj": "43.842.943/0001-74",
-   "proponente": "ENOA AMAZONIA ENERGY SYSTEM LTDA",
-   "linha": "Linha Temática II - Sustentabilidade do agronegócio brasileiro: Nacionalização de máquinas e equipamentos",
-   "uf": "AM",
-   "situacao": "Em análise",
-   "status": "ENVIADO",
-   "fase": "Habilitação",
-   "valor_aprovado": null,
-   "valor_solicitado": 10795330.41,
-   "resumo": null
-  },
-  {
-   "edital": "Mais Inovação - Cadeias Agroindustriais Sustentáveis - 2",
-   "ref": "#2256537",
-   "cnpj": "23.585.778/0001-05",
-   "proponente": "SBV SOLUÇÕES AMBIENTAIS LTDA",
-   "linha": "Linha Temática I – P,D&I para aumento da produtividade agrícola e segurança alimentar nacionais",
-   "uf": "AL",
-   "situacao": "Em análise",
-   "status": "ENVIADO",
-   "fase": "Habilitação",
-   "valor_aprovado": null,
-   "valor_solicitado": 20528334.92,
-   "resumo": null
-  },
-  {
-   "edital": "Mais Inovação - Cadeias Agroindustriais Sustentáveis - 2",
    "ref": "#2256630",
    "cnpj": "55.681.627/0001-47",
    "proponente": "GHS E. SOLUTIONS LTDA - ME",
@@ -9019,20 +7955,6 @@
   },
   {
    "edital": "Mais Inovação - Cadeias Agroindustriais Sustentáveis - 2",
-   "ref": "#2257290",
-   "cnpj": "46.095.983/0001-98",
-   "proponente": "Puro Mel do Pantanal - Entreposto de Mel Produtos Apicolas Ltda",
-   "linha": "Linha Temática I – P,D&I para aumento da produtividade agrícola e segurança alimentar nacionais",
-   "uf": "MS",
-   "situacao": "Em análise",
-   "status": "ENVIADO",
-   "fase": "Habilitação",
-   "valor_aprovado": null,
-   "valor_solicitado": 5030028.8,
-   "resumo": null
-  },
-  {
-   "edital": "Mais Inovação - Cadeias Agroindustriais Sustentáveis - 2",
    "ref": "#2257531",
    "cnpj": "48.567.612/0001-97",
    "proponente": "DPW DRONES LTDA",
@@ -9043,34 +7965,6 @@
    "fase": "Habilitação",
    "valor_aprovado": null,
    "valor_solicitado": 5225000.0,
-   "resumo": null
-  },
-  {
-   "edital": "Mais Inovação - Cadeias Agroindustriais Sustentáveis - 2",
-   "ref": "#2257653",
-   "cnpj": "19.879.775/0001-07",
-   "proponente": "MORADIA LEGAL & GEOSMART FISCAL GOVTECH CONSULTORIA EM TECNOLOGIA DA INFORMACAO LTDA",
-   "linha": "Linha Temática II - Sustentabilidade do agronegócio brasileiro: Nacionalização de máquinas e equipamentos",
-   "uf": "BA",
-   "situacao": "Em análise",
-   "status": "ENVIADO",
-   "fase": "Habilitação",
-   "valor_aprovado": null,
-   "valor_solicitado": 25000000.0,
-   "resumo": null
-  },
-  {
-   "edital": "Mais Inovação - Cadeias Agroindustriais Sustentáveis - 2",
-   "ref": "#2257697",
-   "cnpj": "31.988.408/0001-47",
-   "proponente": "AQUASOARES LTDA",
-   "linha": "Linha Temática II - Sustentabilidade do agronegócio brasileiro: Nacionalização de máquinas e equipamentos",
-   "uf": "MA",
-   "situacao": "Em análise",
-   "status": "ENVIADO",
-   "fase": "Habilitação",
-   "valor_aprovado": null,
-   "valor_solicitado": 5319977.96,
    "resumo": null
   },
   {
@@ -9103,20 +7997,6 @@
   },
   {
    "edital": "Mais Inovação - Cadeias Agroindustriais Sustentáveis - 2",
-   "ref": "#2258195",
-   "cnpj": "23.492.502/0001-82",
-   "proponente": "SYDY TECNOLOGIA LTDA",
-   "linha": "Linha Temática I – P,D&I para aumento da produtividade agrícola e segurança alimentar nacionais",
-   "uf": "MT",
-   "situacao": "Em análise",
-   "status": "ENVIADO",
-   "fase": "Habilitação",
-   "valor_aprovado": null,
-   "valor_solicitado": 5015553.88,
-   "resumo": null
-  },
-  {
-   "edital": "Mais Inovação - Cadeias Agroindustriais Sustentáveis - 2",
    "ref": "#2258531",
    "cnpj": "49.920.014/0001-12",
    "proponente": "COGUMELO FAZENDA ELDORADO LTDA",
@@ -9127,20 +8007,6 @@
    "fase": "Habilitação",
    "valor_aprovado": null,
    "valor_solicitado": 18989839.2,
-   "resumo": null
-  },
-  {
-   "edital": "Mais Inovação - Cadeias Agroindustriais Sustentáveis - 2",
-   "ref": "#2258613",
-   "cnpj": "45.887.008/0001-50",
-   "proponente": "MBBF AGRO LTDA",
-   "linha": "Linha Temática I – P,D&I para aumento da produtividade agrícola e segurança alimentar nacionais",
-   "uf": "MA",
-   "situacao": "Em análise",
-   "status": "ENVIADO",
-   "fase": "Habilitação",
-   "valor_aprovado": null,
-   "valor_solicitado": 17500000.0,
    "resumo": null
   },
   {
@@ -9173,20 +8039,6 @@
   },
   {
    "edital": "Mais Inovação - Cadeias Agroindustriais Sustentáveis - 2",
-   "ref": "#2259939",
-   "cnpj": "51.405.003/0001-46",
-   "proponente": "ZILLES E CIA LTDA",
-   "linha": "Linha Temática I – P,D&I para aumento da produtividade agrícola e segurança alimentar nacionais",
-   "uf": "RR",
-   "situacao": "Em análise",
-   "status": "ENVIADO",
-   "fase": "Habilitação",
-   "valor_aprovado": null,
-   "valor_solicitado": 17479840.0,
-   "resumo": null
-  },
-  {
-   "edital": "Mais Inovação - Cadeias Agroindustriais Sustentáveis - 2",
    "ref": "#2260123",
    "cnpj": "39.610.760/0001-56",
    "proponente": "Nório Nanotecnologia LTDA",
@@ -9211,20 +8063,6 @@
    "fase": "Habilitação",
    "valor_aprovado": null,
    "valor_solicitado": 5233756.0,
-   "resumo": null
-  },
-  {
-   "edital": "Mais Inovação - Cadeias Agroindustriais Sustentáveis - 2",
-   "ref": "#2260311",
-   "cnpj": "40.072.821/0001-58",
-   "proponente": "Bluest.One Brasil Ltda",
-   "linha": "Linha Temática I – P,D&I para aumento da produtividade agrícola e segurança alimentar nacionais",
-   "uf": "GO",
-   "situacao": "Em análise",
-   "status": "ENVIADO",
-   "fase": "Habilitação",
-   "valor_aprovado": null,
-   "valor_solicitado": 6613104.0,
    "resumo": null
   },
   {
@@ -9285,34 +8123,6 @@
   },
   {
    "edital": "Mais Inovação - Cadeias Agroindustriais Sustentáveis - 2",
-   "ref": "#2262957",
-   "cnpj": "45.499.883/0001-64",
-   "proponente": "ZIBENS ENGENHARIA LTDA",
-   "linha": "Linha Temática III – Pesquisa, Desenvolvimento e Inovação em Alimentos",
-   "uf": "DF",
-   "situacao": "Em análise",
-   "status": "ENVIADO",
-   "fase": "Habilitação",
-   "valor_aprovado": null,
-   "valor_solicitado": 6201693.2,
-   "resumo": null
-  },
-  {
-   "edital": "Mais Inovação - Cadeias Agroindustriais Sustentáveis - 2",
-   "ref": "#2264352",
-   "cnpj": "47.135.122/0001-59",
-   "proponente": "ZAGROS SISTEMAS INTELIGENTES LTDA",
-   "linha": "Linha Temática I – P,D&I para aumento da produtividade agrícola e segurança alimentar nacionais",
-   "uf": "MT",
-   "situacao": "Em análise",
-   "status": "ENVIADO",
-   "fase": "Habilitação",
-   "valor_aprovado": null,
-   "valor_solicitado": 5306934.6,
-   "resumo": null
-  },
-  {
-   "edital": "Mais Inovação - Cadeias Agroindustriais Sustentáveis - 2",
    "ref": "#2264654",
    "cnpj": "14.031.191/0001-63",
    "proponente": "Hinove Agrociência S.A.",
@@ -9323,20 +8133,6 @@
    "fase": "Habilitação",
    "valor_aprovado": null,
    "valor_solicitado": 5016044.59,
-   "resumo": null
-  },
-  {
-   "edital": "Mais Inovação - Cadeias Agroindustriais Sustentáveis - 2",
-   "ref": "#2265567",
-   "cnpj": "50.418.269/0001-60",
-   "proponente": "Alpha Tecnologia e Inovação Ltda",
-   "linha": "Linha Temática I – P,D&I para aumento da produtividade agrícola e segurança alimentar nacionais",
-   "uf": "PE",
-   "situacao": "Em análise",
-   "status": "ENVIADO",
-   "fase": "Habilitação",
-   "valor_aprovado": null,
-   "valor_solicitado": 5003142.84,
    "resumo": null
   },
   {
@@ -9393,20 +8189,6 @@
    "fase": "Habilitação",
    "valor_aprovado": null,
    "valor_solicitado": 5000000.0,
-   "resumo": null
-  },
-  {
-   "edital": "Mais Inovação - Cadeias Agroindustriais Sustentáveis - 2",
-   "ref": "#2267357",
-   "cnpj": "18.393.441/0001-66",
-   "proponente": "A.R.BELO LTDA",
-   "linha": "Linha Temática II - Sustentabilidade do agronegócio brasileiro: Nacionalização de máquinas e equipamentos",
-   "uf": "AM",
-   "situacao": "Em análise",
-   "status": "ENVIADO",
-   "fase": "Habilitação",
-   "valor_aprovado": null,
-   "valor_solicitado": 18470734.93,
    "resumo": null
   },
   {
@@ -44368,5 +43150,5 @@
    "resumo": null
   }
  ],
- "coletado_em": "2026-12-15 04:43"
+ "coletado_em": "2026-12-16 16:56"
 }
