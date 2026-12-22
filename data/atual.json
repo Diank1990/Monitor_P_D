@@ -1,5 +1,5 @@
 {
- "painel_atualizado_em": "2026-12-20",
+ "painel_atualizado_em": "2026-12-21",
  "editais": {
   "Cooperamais Brasil - Empresas": {
    "titulo": "Finep Cooperamais Brasil Tecnologias – Empresas",
@@ -4392,7 +4392,7 @@
    "uf": "TO",
    "situacao": "Em análise",
    "status": "Em análise",
-   "fase": "Habilitação",
+   "fase": "Análise de Mérito",
    "valor_aprovado": null,
    "valor_solicitado": 14560030.2,
    "resumo": null
@@ -4420,7 +4420,7 @@
    "uf": "DF",
    "situacao": "Em análise",
    "status": "Em análise",
-   "fase": "Habilitação",
+   "fase": "Análise de Mérito",
    "valor_aprovado": null,
    "valor_solicitado": 5017500.0,
    "resumo": null
@@ -5106,7 +5106,7 @@
    "uf": "PE",
    "situacao": "Em análise",
    "status": "Em análise",
-   "fase": "Habilitação",
+   "fase": "Análise de Mérito",
    "valor_aprovado": null,
    "valor_solicitado": 5003142.84,
    "resumo": null
@@ -17601,6 +17601,20 @@
   },
   {
    "edital": "Mais Inovação - Mobilidade Sustentável - 2",
+   "ref": "5496/26",
+   "cnpj": "57.421.277/0001-05",
+   "proponente": "NANOAMAZON SOLUTIONS LTDA",
+   "linha": "Linha 2: Mobilidade Aquaviária",
+   "uf": "PA",
+   "situacao": "Em análise",
+   "status": "Em análise",
+   "fase": "Habilitação",
+   "valor_aprovado": null,
+   "valor_solicitado": 6408130.0,
+   "resumo": null
+  },
+  {
+   "edital": "Mais Inovação - Mobilidade Sustentável - 2",
    "ref": "#1301368",
    "cnpj": "54.705.099/0001-56",
    "proponente": "FCX Aero S.A.",
@@ -18563,20 +18577,6 @@
    "fase": "Habilitação",
    "valor_aprovado": null,
    "valor_solicitado": 5499956.0,
-   "resumo": null
-  },
-  {
-   "edital": "Mais Inovação - Mobilidade Sustentável - 2",
-   "ref": "#2375332",
-   "cnpj": "57.421.277/0001-05",
-   "proponente": "NANOAMAZON SOLUTIONS LTDA",
-   "linha": "Linha 2: Mobilidade Aquaviária",
-   "uf": "PA",
-   "situacao": "Em análise",
-   "status": "Enviado",
-   "fase": "Habilitação",
-   "valor_aprovado": null,
-   "valor_solicitado": 6408130.0,
    "resumo": null
   },
   {
@@ -19809,6 +19809,20 @@
    "fase": null,
    "valor_aprovado": null,
    "valor_solicitado": 6999917.58,
+   "resumo": null
+  },
+  {
+   "edital": "Mais Inovação - Saúde / Empresas - 2",
+   "ref": "3901/26",
+   "cnpj": "19.570.720/0001-10",
+   "proponente": "HIPOLABOR FARMACÊUTICA LTDA",
+   "linha": "Linha temática II - Produtos Biológicos e Biossimilares",
+   "uf": "MG",
+   "situacao": "Reprovado",
+   "status": "Reprovado",
+   "fase": null,
+   "valor_aprovado": null,
+   "valor_solicitado": 8000000.0,
    "resumo": null
   },
   {
@@ -21083,20 +21097,6 @@
    "fase": "Habilitação",
    "valor_aprovado": null,
    "valor_solicitado": 5000273.6,
-   "resumo": null
-  },
-  {
-   "edital": "Mais Inovação - Saúde / Empresas - 2",
-   "ref": "3901/26",
-   "cnpj": "19.570.720/0001-10",
-   "proponente": "HIPOLABOR FARMACÊUTICA LTDA",
-   "linha": "Linha temática II - Produtos Biológicos e Biossimilares",
-   "uf": "MG",
-   "situacao": "Em análise",
-   "status": "Em análise",
-   "fase": "Análise de Mérito",
-   "valor_aprovado": null,
-   "valor_solicitado": 8000000.0,
    "resumo": null
   },
   {
@@ -44396,5 +44396,5 @@
    "resumo": null
   }
  ],
- "coletado_em": "2026-12-21 16:50"
+ "coletado_em": "2026-12-22 14:35"
 }

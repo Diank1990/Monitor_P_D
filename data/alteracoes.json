@@ -1,6 +1,12 @@
 {
  "execucoes": [
   {
+   "data": "2026-12-22 14:35",
+   "painel": "2026-12-21",
+   "alteracoes": 6,
+   "carga_inicial": false
+  },
+  {
    "data": "2026-12-21 16:50",
    "painel": "2026-12-20",
    "alteracoes": 1064,
@@ -200,6 +206,72 @@
   }
  ],
  "eventos": [
+  {
+   "data": "2026-12-22 14:35",
+   "painel": "2026-12-21",
+   "edital": "Mais Inovação - Mobilidade Sustentável - 2",
+   "ref": "5496/26",
+   "cnpj": "57.421.277/0001-05",
+   "proponente": "NANOAMAZON SOLUTIONS LTDA",
+   "tipo": "Número de referência atribuído",
+   "de": "#2375332",
+   "para": "5496/26"
+  },
+  {
+   "data": "2026-12-22 14:35",
+   "painel": "2026-12-21",
+   "edital": "Mais Inovação - Cadeias Agroindustriais Sustentáveis - 2",
+   "ref": "5374/26",
+   "cnpj": "11.574.961/0001-26",
+   "proponente": "Clivar Reprodução Bovina LTDA",
+   "tipo": "Mudança de fase",
+   "de": "Habilitação",
+   "para": "Análise de Mérito"
+  },
+  {
+   "data": "2026-12-22 14:35",
+   "painel": "2026-12-21",
+   "edital": "Mais Inovação - Cadeias Agroindustriais Sustentáveis - 2",
+   "ref": "5376/26",
+   "cnpj": "19.031.125/0001-07",
+   "proponente": "MACOFREN TECNOLOGIAS",
+   "tipo": "Mudança de fase",
+   "de": "Habilitação",
+   "para": "Análise de Mérito"
+  },
+  {
+   "data": "2026-12-22 14:35",
+   "painel": "2026-12-21",
+   "edital": "Mais Inovação - Cadeias Agroindustriais Sustentáveis - 2",
+   "ref": "5426/26",
+   "cnpj": "50.418.269/0001-60",
+   "proponente": "Alpha Tecnologia e Inovação Ltda",
+   "tipo": "Mudança de fase",
+   "de": "Habilitação",
+   "para": "Análise de Mérito"
+  },
+  {
+   "data": "2026-12-22 14:35",
+   "painel": "2026-12-21",
+   "edital": "Mais Inovação - Saúde / Empresas - 2",
+   "ref": "3901/26",
+   "cnpj": "19.570.720/0001-10",
+   "proponente": "HIPOLABOR FARMACÊUTICA LTDA",
+   "tipo": "Mudança de situação",
+   "de": "Em análise (Análise de Mérito)",
+   "para": "Reprovado"
+  },
+  {
+   "data": "2026-12-22 14:35",
+   "painel": "2026-12-21",
+   "edital": "Mais Inovação - Mobilidade Sustentável - 2",
+   "ref": "5496/26",
+   "cnpj": "57.421.277/0001-05",
+   "proponente": "NANOAMAZON SOLUTIONS LTDA",
+   "tipo": "Mudança de status",
+   "de": "Enviado",
+   "para": "Em análise"
+  },
   {
    "data": "2026-12-21 16:50",
    "painel": "2026-12-20",
