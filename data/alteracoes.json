@@ -1,6 +1,12 @@
 {
  "execucoes": [
   {
+   "data": "2026-12-23 14:24",
+   "painel": "2026-12-22",
+   "alteracoes": 14,
+   "carga_inicial": false
+  },
+  {
    "data": "2026-12-22 14:35",
    "painel": "2026-12-21",
    "alteracoes": 6,
@@ -206,6 +212,160 @@
   }
  ],
  "eventos": [
+  {
+   "data": "2026-12-23 14:24",
+   "painel": "2026-12-22",
+   "edital": "Mais Inovação - Mobilidade Sustentável - 2",
+   "ref": "5498/26",
+   "cnpj": "54.134.735/0001-37",
+   "proponente": "ESTALEIRO O CAPITÃO LTDA",
+   "tipo": "Número de referência atribuído",
+   "de": "#2375686",
+   "para": "5498/26"
+  },
+  {
+   "data": "2026-12-23 14:24",
+   "painel": "2026-12-22",
+   "edital": "Mais Inovação - Cadeias Agroindustriais Sustentáveis - 2",
+   "ref": "3005/26",
+   "cnpj": "02.914.460/0112-76",
+   "proponente": "SEARA ALIMENTOS LTDA",
+   "tipo": "Mudança de situação",
+   "de": "Em análise (Análise de Mérito)",
+   "para": "Aprovado (Em contratação) – valor aprovado 25000000.00"
+  },
+  {
+   "data": "2026-12-23 14:24",
+   "painel": "2026-12-22",
+   "edital": "Mais Inovação - Cadeias Agroindustriais Sustentáveis - 2",
+   "ref": "3220/26",
+   "cnpj": "23.171.257/0001-01",
+   "proponente": "DALCA ROBOTICA LTDA",
+   "tipo": "Mudança de situação",
+   "de": "Em análise (Análise de Mérito)",
+   "para": "Aprovado (Em contratação) – valor aprovado 24133888.24"
+  },
+  {
+   "data": "2026-12-23 14:24",
+   "painel": "2026-12-22",
+   "edital": "Mais Inovação - Cadeias Agroindustriais Sustentáveis - 2",
+   "ref": "3230/26",
+   "cnpj": "04.703.272/0001-09",
+   "proponente": "GRANFINALE SISTEMAS AGRICOLAS LTDA",
+   "tipo": "Mudança de situação",
+   "de": "Em análise (Análise de Mérito)",
+   "para": "Reprovado"
+  },
+  {
+   "data": "2026-12-23 14:24",
+   "painel": "2026-12-22",
+   "edital": "Mais Inovação - Cadeias Agroindustriais Sustentáveis - 2",
+   "ref": "5431/26",
+   "cnpj": "38.112.676/0001-40",
+   "proponente": "Microciclo Biotecnologia Ltda",
+   "tipo": "Mudança de fase",
+   "de": "Habilitação",
+   "para": "Análise de Mérito"
+  },
+  {
+   "data": "2026-12-23 14:24",
+   "painel": "2026-12-22",
+   "edital": "Mais Inovação - Mobilidade Sustentável - 2",
+   "ref": "3092/26",
+   "cnpj": "14.490.065/0001-77",
+   "proponente": "DELIVERY MUCH TECNOLOGIA SA",
+   "tipo": "Mudança de status",
+   "de": "Em contratação",
+   "para": "Em execução"
+  },
+  {
+   "data": "2026-12-23 14:24",
+   "painel": "2026-12-22",
+   "edital": "Mais Inovação - Saúde / Empresas - 2",
+   "ref": "4711/26",
+   "cnpj": "21.604.144/0001-27",
+   "proponente": "Cellavita Pesquisa Cientificas Ltda",
+   "tipo": "Mudança de situação",
+   "de": "Em análise (Análise de Mérito)",
+   "para": "Aprovado (Em contratação) – valor aprovado 9486135.38"
+  },
+  {
+   "data": "2026-12-23 14:24",
+   "painel": "2026-12-22",
+   "edital": "Mais Inovação - Semicondutores - 2",
+   "ref": "4975/26",
+   "cnpj": "06.994.507/0001-94",
+   "proponente": "LC INDÚSTRIA ELETRÔNICA LTDA",
+   "tipo": "Mudança de fase",
+   "de": "Habilitação",
+   "para": "Análise de Mérito"
+  },
+  {
+   "data": "2026-12-23 14:24",
+   "painel": "2026-12-22",
+   "edital": "Mais Inovação - Tecnologias Digitais - 2",
+   "ref": "3070/26",
+   "cnpj": "34.226.198/0001-48",
+   "proponente": "Seazone Investimentos LTDA",
+   "tipo": "Mudança de situação",
+   "de": "Em análise (Análise de Mérito)",
+   "para": "Reprovado"
+  },
+  {
+   "data": "2026-12-23 14:24",
+   "painel": "2026-12-22",
+   "edital": "Mais Inovação - Tecnologias Digitais - 2",
+   "ref": "3621/26",
+   "cnpj": "23.171.257/0001-01",
+   "proponente": "DALCA ROBOTICA LTDA",
+   "tipo": "Mudança de situação",
+   "de": "Em análise (Análise de Mérito)",
+   "para": "Aprovado (Em contratação) – valor aprovado 6753547.89"
+  },
+  {
+   "data": "2026-12-23 14:24",
+   "painel": "2026-12-22",
+   "edital": "Mais Inovação - Transformação Mineral - 2",
+   "ref": "4044/26",
+   "cnpj": "43.240.976/0001-44",
+   "proponente": "C3A INDUSTRIA DE METAIS EM GERAL LTDA",
+   "tipo": "Mudança de situação",
+   "de": "Em análise (Análise de Mérito)",
+   "para": "Aprovado (Em contratação) – valor aprovado 19339298.08"
+  },
+  {
+   "data": "2026-12-23 14:24",
+   "painel": "2026-12-22",
+   "edital": "Mais Inovação - Transição Energética - 2",
+   "ref": "3720/26",
+   "cnpj": "23.637.697/0001-01",
+   "proponente": "Alcoa Alumínio S.A",
+   "tipo": "Mudança de situação",
+   "de": "Em análise (Análise de Mérito)",
+   "para": "Aprovado (Em contratação) – valor aprovado 17057157.32"
+  },
+  {
+   "data": "2026-12-23 14:24",
+   "painel": "2026-12-22",
+   "edital": "Mais Inovação - Transição Energética - 2",
+   "ref": "4364/26",
+   "cnpj": "19.710.442/0001-50",
+   "proponente": "Embeddo Computacão Aplicada Ltda",
+   "tipo": "Mudança de situação",
+   "de": "Em análise (Análise de Mérito)",
+   "para": "Aprovado (Em contratação) – valor aprovado 10318528.00"
+  },
+  {
+   "data": "2026-12-23 14:24",
+   "painel": "2026-12-22",
+   "edital": "Mais Inovação - Mobilidade Sustentável - 2",
+   "ref": "5498/26",
+   "cnpj": "54.134.735/0001-37",
+   "proponente": "ESTALEIRO O CAPITÃO LTDA",
+   "tipo": "Mudança de status",
+   "de": "Enviado",
+   "para": "Em análise"
+  },
   {
    "data": "2026-12-22 14:35",
    "painel": "2026-12-21",

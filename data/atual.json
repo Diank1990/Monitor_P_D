@@ -1,5 +1,5 @@
 {
- "painel_atualizado_em": "2026-12-21",
+ "painel_atualizado_em": "2026-12-22",
  "editais": {
   "Cooperamais Brasil - Empresas": {
    "titulo": "Finep Cooperamais Brasil Tecnologias – Empresas",
@@ -1949,6 +1949,20 @@
   },
   {
    "edital": "Mais Inovação - Cadeias Agroindustriais Sustentáveis - 2",
+   "ref": "3005/26",
+   "cnpj": "02.914.460/0112-76",
+   "proponente": "SEARA ALIMENTOS LTDA",
+   "linha": "Linha Temática III – Pesquisa, Desenvolvimento e Inovação em Alimentos",
+   "uf": "SC",
+   "situacao": "Aprovado",
+   "status": "Em contratação",
+   "fase": null,
+   "valor_aprovado": 25000000.0,
+   "valor_solicitado": null,
+   "resumo": "O projeto BIOPRO-IMUNO visa o desenvolvimento de um ingrediente proteico funcional com potencial imunomodulador, obtido a partir de biomassa de fungos filamentosos, por meio de uma abordagem integrada que combina bioprospecção, engenharia metabólica e engenharia de bioprocessos. Serão aplicadas estratégias de modulação dirigida da composição bioativa, incluindo o enriquecimento de meios de cultivo, possivelmente com uso de coprodutos na formulação do meio de cultivo, otimização de parâmetros fermentativos, aprimoramento do processamento da biomassa e desenvolvimento de cepas de alta performance otimizadas por edição gênica de precisão com foco em reprogramação metabólica para aumento da eficiência de conversão de carbono em biomassa e proteína, modulação da composição da parede celular visando maior digestibilidade e biodisponibilidade dos nutrientes, e potencialização da biossíntese de metabólitos bioativos associados à atividade imunomoduladora. \nO ingrediente que será desenvolvido apresenta aplicação potencial em formulações de alimentos funcionais e suplementos voltados a populações com necessidades nutricionais específicas, com destaque para indivíduos imunocomprometidos. \n\nA iniciativa responde à limitada disponibilidade de ingredientes bioativos com funcionalidade comprovada para suporte imunológico em populações com necessidades específicas, como pacientes oncológicos, pessoas com doenças raras e imunocomprometidos. \n\nAlém do exposto, a proposta contribui para a agregação de valor à biomassa microbiana, o fortalecimento da bioeconomia e o aumento da competitividade e soberania tecnológica da indústria nacional de alimentos inovadores, alinhando-se a demandas estratégicas de saúde pública e sustentabilidade."
+  },
+  {
+   "edital": "Mais Inovação - Cadeias Agroindustriais Sustentáveis - 2",
    "ref": "3006/26",
    "cnpj": "31.406.714/0001-28",
    "proponente": "ONFARM TECNOLOGIA PARA A PECUARIA LTDA",
@@ -2030,6 +2044,20 @@
    "valor_aprovado": 6524751.4,
    "valor_solicitado": null,
    "resumo": "O projeto propõe o desenvolvimento e a validação, em escala piloto, de uma rota tecnológica nacional para produção de bioinsumos agrícolas a partir de resíduos proteicos da cadeia do couro bovino. A proposta parte da experiência já acumulada pela AMINNOVATIO no aproveitamento desses resíduos para obtenção de fertilizantes à base de aminoácidos e busca avançar para uma nova geração de formulações bioestimulantes/biofertilizantes, mais padronizadas, rastreáveis e direcionadas a diferentes fases do desenvolvimento das plantas.\n\nA inovação central está na transformação de uma matriz residual complexa, historicamente associada a passivos ambientais da indústria coureira, em insumos agrícolas de maior valor agregado. Para isso, o projeto prevê estudos de caracterização da matéria-prima, controle das condições de hidrólise, separação, concentração e fracionamento de aminoácidos, peptídeos e compostos orgânicos solúveis, além do controle e reciclagem tecnológica do cromo presente na matriz residual. A proposta está alinhada aos princípios da economia circular, da bioeconomia e da valorização sustentável de resíduos industriais.\n\nDiferentemente da produção convencional de hidrolisados proteicos de aplicação geral, o projeto busca identificar quais frações de aminoácidos livres, combinações de aminoácidos, cadeias peptídicas de diferentes massas moleculares e compostos orgânicos associados apresentam maior potencial de atuação agronômica. As formulações serão desenvolvidas para funções específicas, como estímulo ao enraizamento, melhoria da absorção de nutrientes, apoio ao crescimento vegetativo, suporte às fases reprodutivas e aumento da eficiência de uso e assimilação de nitrogênio, fósforo e potássio pelas plantas.\n\nAs etapas técnicas incluem hidrólise química e enzimática, seleção de frações funcionais, caracterização química dos perfis de aminoácidos e peptídeos, combinação com nutrientes minerais, avaliação de estabilidade físico-química, compatibilidade biológica e validações agronômicas em ambiente relevante. Também serão avaliados os efeitos das formulações sobre o desenvolvimento das plantas, a eficiência nutricional, a microbiota associada à rizosfera e processos relacionados ao metabolismo do nitrogênio.\n\nComo resultado, espera-se obter protótipos líquidos caracterizados, estáveis e padronizados, com recomendação de uso por fase fenológica, incluindo formulações voltadas ao desenvolvimento inicial e formação de raízes, ao crescimento vegetativo e às fases de maior demanda nutricional e produtiva. O projeto também deverá gerar parâmetros críticos de processo para produção piloto, critérios de qualidade, rastreabilidade, controle de contaminantes e dados técnicos necessários para futura regularização, proteção intelectual, escalonamento industrial e inserção comercial.\n\nSob a perspectiva ambiental, tecnológica e socioeconômica, a proposta contribui para reduzir passivos da cadeia do couro, ampliar o aproveitamento de matérias-primas nacionais e fortalecer o desenvolvimento de bioinsumos agrícolas sustentáveis no Brasil. Ao final, espera-se disponibilizar uma tecnologia com potencial de aplicação em culturas estratégicas para a segurança alimentar nacional, contribuindo para uma agricultura mais eficiente, menos dependente de insumos convencionais e integrada aos princípios da economia circular."
+  },
+  {
+   "edital": "Mais Inovação - Cadeias Agroindustriais Sustentáveis - 2",
+   "ref": "3220/26",
+   "cnpj": "23.171.257/0001-01",
+   "proponente": "DALCA ROBOTICA LTDA",
+   "linha": "Linha Temática I – P,D&I para aumento da produtividade agrícola e segurança alimentar nacionais",
+   "uf": "RS",
+   "situacao": "Aprovado",
+   "status": "Em contratação",
+   "fase": null,
+   "valor_aprovado": 24133888.24,
+   "valor_solicitado": null,
+   "resumo": "O projeto visa desenvolver um sistema autônomo para navegação interna em corredores de pomares, superando as limitações dos drones convencionais, que não conseguem operar nesses ambientes. A solução integra um drone autônomo de baixo custo, equipado com câmeras Stereo 3D, computador de alta performance e um software de IA avançado, capaz de mapear o ambiente e processar imagens captadas em alta velocidade. Um algoritmo de IA permitirá a reconstrução e aprimoramento das imagens, viabilizando a virtualização detalhada das plantas. Todos os dados gerados serão acessíveis por meio de uma plataforma SaaS, proporcionando monitoramento remoto e suporte à tomada de decisão. Inicialmente, o foco será na contagem automatizada de frutas, com potencial de expansão para outras análises na gestão agrícola."
   },
   {
    "edital": "Mais Inovação - Cadeias Agroindustriais Sustentáveis - 2",
@@ -3293,6 +3321,20 @@
   },
   {
    "edital": "Mais Inovação - Cadeias Agroindustriais Sustentáveis - 2",
+   "ref": "3230/26",
+   "cnpj": "04.703.272/0001-09",
+   "proponente": "GRANFINALE SISTEMAS AGRICOLAS LTDA",
+   "linha": "Linha Temática II - Sustentabilidade do agronegócio brasileiro: Nacionalização de máquinas e equipamentos",
+   "uf": "PR",
+   "situacao": "Reprovado",
+   "status": "Reprovado",
+   "fase": null,
+   "valor_aprovado": null,
+   "valor_solicitado": 25000000.0,
+   "resumo": null
+  },
+  {
+   "edital": "Mais Inovação - Cadeias Agroindustriais Sustentáveis - 2",
    "ref": "3231/26",
    "cnpj": "04.099.288/0001-54",
    "proponente": "RICEFER EQUIPAMENTOS INOX LTDA",
@@ -3825,20 +3867,6 @@
   },
   {
    "edital": "Mais Inovação - Cadeias Agroindustriais Sustentáveis - 2",
-   "ref": "3005/26",
-   "cnpj": "02.914.460/0112-76",
-   "proponente": "SEARA ALIMENTOS LTDA",
-   "linha": "Linha Temática III – Pesquisa, Desenvolvimento e Inovação em Alimentos",
-   "uf": "SC",
-   "situacao": "Em análise",
-   "status": "Em análise",
-   "fase": "Análise de Mérito",
-   "valor_aprovado": null,
-   "valor_solicitado": 25000000.0,
-   "resumo": null
-  },
-  {
-   "edital": "Mais Inovação - Cadeias Agroindustriais Sustentáveis - 2",
    "ref": "3017/26",
    "cnpj": "44.140.855/0001-93",
    "proponente": "ENISA - INOVAÇÃO E INFRAESTRUTURAS S.A.",
@@ -3849,20 +3877,6 @@
    "fase": "Análise de Mérito",
    "valor_aprovado": null,
    "valor_solicitado": 25000000.0,
-   "resumo": null
-  },
-  {
-   "edital": "Mais Inovação - Cadeias Agroindustriais Sustentáveis - 2",
-   "ref": "3220/26",
-   "cnpj": "23.171.257/0001-01",
-   "proponente": "DALCA ROBOTICA LTDA",
-   "linha": "Linha Temática I – P,D&I para aumento da produtividade agrícola e segurança alimentar nacionais",
-   "uf": "RS",
-   "situacao": "Em análise",
-   "status": "Em análise",
-   "fase": "Análise de Mérito",
-   "valor_aprovado": null,
-   "valor_solicitado": 34787056.0,
    "resumo": null
   },
   {
@@ -3891,20 +3905,6 @@
    "fase": "Análise de Mérito",
    "valor_aprovado": null,
    "valor_solicitado": 9795008.27,
-   "resumo": null
-  },
-  {
-   "edital": "Mais Inovação - Cadeias Agroindustriais Sustentáveis - 2",
-   "ref": "3230/26",
-   "cnpj": "04.703.272/0001-09",
-   "proponente": "GRANFINALE SISTEMAS AGRICOLAS LTDA",
-   "linha": "Linha Temática II - Sustentabilidade do agronegócio brasileiro: Nacionalização de máquinas e equipamentos",
-   "uf": "PR",
-   "situacao": "Em análise",
-   "status": "Em análise",
-   "fase": "Análise de Mérito",
-   "valor_aprovado": null,
-   "valor_solicitado": 25000000.0,
    "resumo": null
   },
   {
@@ -5176,7 +5176,7 @@
    "uf": "RN",
    "situacao": "Em análise",
    "status": "Em análise",
-   "fase": "Habilitação",
+   "fase": "Análise de Mérito",
    "valor_aprovado": null,
    "valor_solicitado": 5122118.43,
    "resumo": null
@@ -16067,7 +16067,7 @@
    "linha": "Linha 1: Mobilidade Aérea",
    "uf": "SC",
    "situacao": "Aprovado",
-   "status": "Em contratação",
+   "status": "Em execução",
    "fase": null,
    "valor_aprovado": 16755782.13,
    "valor_solicitado": null,
@@ -17615,6 +17615,20 @@
   },
   {
    "edital": "Mais Inovação - Mobilidade Sustentável - 2",
+   "ref": "5498/26",
+   "cnpj": "54.134.735/0001-37",
+   "proponente": "ESTALEIRO O CAPITÃO LTDA",
+   "linha": "Linha 2: Mobilidade Aquaviária",
+   "uf": "MT",
+   "situacao": "Em análise",
+   "status": "Em análise",
+   "fase": "Habilitação",
+   "valor_aprovado": null,
+   "valor_solicitado": 9294289.8,
+   "resumo": null
+  },
+  {
+   "edital": "Mais Inovação - Mobilidade Sustentável - 2",
    "ref": "#1301368",
    "cnpj": "54.705.099/0001-56",
    "proponente": "FCX Aero S.A.",
@@ -18623,20 +18637,6 @@
   },
   {
    "edital": "Mais Inovação - Mobilidade Sustentável - 2",
-   "ref": "#2375686",
-   "cnpj": "54.134.735/0001-37",
-   "proponente": "ESTALEIRO O CAPITÃO LTDA",
-   "linha": "Linha 2: Mobilidade Aquaviária",
-   "uf": "MT",
-   "situacao": "Em análise",
-   "status": "Enviado",
-   "fase": "Habilitação",
-   "valor_aprovado": null,
-   "valor_solicitado": 9294289.8,
-   "resumo": null
-  },
-  {
-   "edital": "Mais Inovação - Mobilidade Sustentável - 2",
    "ref": "#2375806",
    "cnpj": "28.673.609/0001-40",
    "proponente": "Tracel Industrial, Comercio e Serviços Ltda.",
@@ -19012,6 +19012,20 @@
    "valor_aprovado": 5000357.06,
    "valor_solicitado": null,
    "resumo": "O desenvolvimento de potenciais fármacos baseados em pequenos RNA de interferência - siRNAs para auxiliar no tratamento de neoplasias, a exemplo no auxílio do tratamento da Leucemia Mielóide Crônica - LMC, apresenta-se como estratégia de terapia avançada ao SUS/MS. A Plataforma PBioTecSiRNAs é primeira plataforma biotecnológica nacional, que integrará validação in silico, validação in vitro e validação in vivo para predição, prospecção, validação e desenvolvimento de potenciais fármacos baseados em siRNAs para auxiliar no tratamento de pacientes refratários à quimioterapia baseda em inibidores de tirosina quinase. A referida plataforma biotecnológica objetiva o desenvolvimento de software preditivo de potenciais siRNAs, software PBioTecSiRNAs. Os potenciais siRNAs serão preditos e prospectados por modelagem in silico por meio da análise de padrões de sequências, padrões de energia, estabilidade termodinâmica das interações moleculares e aprendizado de máquina (Machine Learning), apresenta uma abordagem inovadora para predição de potenciais siRNAs bioativos para serem validados por modelos in vitro, em linhagens celulares de LMC, e por modelos in vivo, em modelos animais para estudos de LMC, por meio das técnicas de cultivos celulares, de citogenética de tumores, de biologia molecular, em especial a análise de expressão gênica do gene quimérico BCR-ABL, triagem de variações genéticas nos transcritos do gene quimérico BCR-ABL por sequenciamento, entre outras, o desenvolvimento do software PBioTecSiRNAs e os resultados experimentais serão submetidos à validações externas realizadas pelas ICTs parceiras das Regiões Nordeste e Norte. O desenvolvimento será possível em razão do financiamento pela FINEP e pelo MCTI.  A determinação de potenciais siRNAs bioativos por meio da Plataforma PBioTecSiRNAs possibilitará ao Brasil, em especial o Estado da Paraíba, a médio e longo prazos, tornarem-se exportadores de produtos e serviços biotecnológicos de alto valor agregado em terapias avançadas no cenário nacional e internacional, mitigando a assimetria tecnológica, reduzindo o desequilíbrio da balança comercial e ofertando “fármacos portadores de futuro” para auxiliar no tratamento de LMC, sendo fundamental para redução do custo e da letalidade causadas por LMC no Brasil e no mundo."
+  },
+  {
+   "edital": "Mais Inovação - Saúde / Empresas - 2",
+   "ref": "4711/26",
+   "cnpj": "21.604.144/0001-27",
+   "proponente": "Cellavita Pesquisa Cientificas Ltda",
+   "linha": "Linha temática III - Pesquisa Clínica",
+   "uf": "SP",
+   "situacao": "Aprovado",
+   "status": "Em contratação",
+   "fase": null,
+   "valor_aprovado": 9486135.38,
+   "valor_solicitado": null,
+   "resumo": "A ELA é uma doença neurodegenerativa progressiva e fatal que compromete os neurônios motores superiores e inferiores, levando à fraqueza muscular progressiva, à atrofia, à insuficiência respiratória e ao óbito, geralmente em poucos anos após o início dos sintomas. As terapias atualmente disponíveis proporcionam benefício clínico limitado sobre a sobrevida e a progressão funcional, o que torna urgente o desenvolvimento de novas abordagens terapêuticas capazes de modificar o curso da doença (KIERNAN et al., 2011).\nO NestaCell® tem capacidade de atuar em múltiplos mecanismos envolvidos na neurodegeneração, incluindo inflamação, estresse oxidativo e morte neuronal. Seu perfil biológico diferenciado inclui a expressão de 44 transcritos associados à neuroproteção e à neuroregeneração. Estudos pré-clínicos demonstraram que, após administração intravenosa, as células do NestaCell® alcançam tecidos do sistema nervoso central em modelos experimentais de doenças neurodegenerativas (WENCESLAU et al., 2022). No modelo murino de Esclerose Lateral Amiotrófica (ALS-SOD1G93A), o tratamento promoveu maior sobrevivência neuronal, redução da astrogliose, atraso no início dos sintomas e desaceleração da progressão da doença (dados internos). Esses resultados fornecem evidências que sustentam a avaliação clínica do produto em pacientes com ELA (ensaio clínico de FASE 1/2) uma doença grave, progressiva e com opções terapêuticas limitadas.  \nO estudo será conduzido em desenho unicêntrico, sequencial, aberto e de dose única, com a inclusão de 10 participantes adultos com diagnóstico de ELA definida e provável segundo os critérios de El Escorial, tempo de doença inferior a dois anos e capacidade vital funcional preservada. Os participantes receberão uma dose única do produto (6 milhões de células/kg peso) por via intravenosa, e serão acompanhados ao longo de 10 meses, em sete visitas programadas. O desfecho primário combinará a avaliação de segurança, por meio do registro de EAs; e o desfecho secundária, inclui a avaliação de eficácia, por meio da escala ALSFRS-R, complementada por avaliações clínicas, de neuroimagem, IMC, biomarcadores, capacidade pulmonar, qualidade de vida e sobrevida.\nA relevância da proposta decorre da combinação entre o ineditismo da abordagem terapêutica, o rigor metodológico do estudo e a sua condução integralmente nacional, em uma área de elevada necessidade médica não atendida. O produto investigacional já dispõe de histórico clínico de segurança favorável em outra doença neurodegenerativa, o que reduz o risco do desenvolvimento e fortalece a fundamentação científica do estudo em Esclerose Lateral Amiotrófica (FERNANDES et al., 2025).\nA expectativa é que o projeto gere evidências clínicas consistentes sobre a segurança e o sinal de eficácia do produto, contribua para o conhecimento da fisiopatologia da doença e para o desenvolvimento de uma nova classe terapêutica nacional, além de subsidiar a estratégia de registro sanitário e a futura incorporação ao Sistema Único de Saúde. A iniciativa fortalece a pesquisa clínica brasileira em terapias avançadas, qualifica recursos humanos e infraestrutura nacionais e oferece nova perspectiva a pacientes e familiares que enfrentam uma doença hoje sem cura. A condução integralmente nacional do estudo, com produção do NestaCell® no país e parceria com Instituição Científica, Tecnológica e de Inovação, reforça o caráter estratégico da iniciativa e a sua aderência às prioridades de fortalecimento da pesquisa clínica e da autonomia tecnológica em saúde, com potencial de transformação do cenário terapêutico de uma doença hoje sem alternativas eficazes."
   },
   {
    "edital": "Mais Inovação - Saúde / Empresas - 2",
@@ -22319,20 +22333,6 @@
   },
   {
    "edital": "Mais Inovação - Saúde / Empresas - 2",
-   "ref": "4711/26",
-   "cnpj": "21.604.144/0001-27",
-   "proponente": "Cellavita Pesquisa Cientificas Ltda",
-   "linha": "Linha temática III - Pesquisa Clínica",
-   "uf": "SP",
-   "situacao": "Em análise",
-   "status": "Em análise",
-   "fase": "Análise de Mérito",
-   "valor_aprovado": null,
-   "valor_solicitado": 9486135.38,
-   "resumo": null
-  },
-  {
-   "edital": "Mais Inovação - Saúde / Empresas - 2",
    "ref": "4713/26",
    "cnpj": "02.814.280/0001-05",
    "proponente": "Cienlabor Industria e Comercio Ltda",
@@ -23348,7 +23348,7 @@
    "uf": "MG",
    "situacao": "Em análise",
    "status": "Em análise",
-   "fase": "Habilitação",
+   "fase": "Análise de Mérito",
    "valor_aprovado": null,
    "valor_solicitado": 7300000.0,
    "resumo": null
@@ -24052,6 +24052,20 @@
    "valor_aprovado": 8350723.07,
    "valor_solicitado": null,
    "resumo": "A Infantia LTDA é uma empresa brasileira que desenvolve soluções para apoiar mães, pais e responsáveis na mediação parental no mundo digital. Seu trabalho parte de um problema social e tecnológico cada vez mais relevante: crianças e adolescentes estão expostos, em ambientes digitais, a conteúdos, interações e dinâmicas que podem comprometer sua segurança, seu desenvolvimento e sua saúde física ou mental, enquanto as famílias nem sempre dispõem de instrumentos adequados para compreender esses contextos e agir de forma proporcional, preventiva e respeitosa à privacidade das crianças ou adolescentes.\n\nComo resposta a esse desafio, a empresa já dispõe de uma solução funcional voltada à proteção digital de crianças e adolescentes no contexto familiar. Essa solução opera a partir da captação de sinais textuais exibidos no dispositivo Android da criança ou do adolescente, posteriormente anonimizados e analisados por inteligência artificial para geração de alertas e percepções relevantes aos pais ou responsáveis. Sua lógica de funcionamento está orientada pelo respeito à privacidade, buscando identificar contextos de risco e apoiar a tomada de decisão familiar sem converter a proteção em vigilância excessiva.\n\nO projeto apresentado neste certame propõe significativa evolução dessa base funcional para uma solução tecnologicamente mais abrangente, precisa e adaptativa. Entre os avanços pretendidos estão a ampliação da compatibilidade técnica com outros sistemas operacionais, a incorporação de diferentes modalidades de sinais, como áudio e imagens, o aumento da precisão contextual, a melhor diferenciação entre níveis de risco e a explicabilidade dos resultados. Com isso, busca-se ampliar a capacidade preventiva e a utilidade prática da solução frente à rápida transformação dos ambientes digitais frequentados por crianças e adolescentes.\n\nO núcleo inovador do projeto está na adoção de uma arquitetura de multiagentes de Inteligência Artificial, concebida para distribuir funções distintas. Os comportamentos mais relevantes, como exploração sexual infantil, suicídio e fuga, por exemplo, terão seus agentes dedicados. Haverá ainda agentes para identificar contexto, para avaliar padrões de comportamento e para avaliar gravidades de situação. Além disso, a arquitetura disponibilizará triagem do tipo de parentalidade e  pílulas do conhecimento específicas para o tipo de parentalidade, contribuindo sobremaneira para melhor utilização dos resultados obtidos pela I.A.\n\nO projeto se apoia em abordagem interdisciplinar entre Psicologia, Ciência da Computação e Matemática, com suporte acadêmico da Universidade Federal do Espírito Santo e da Universidade de São Paulo: instituições que já possuem parceria firmada com a empresa. Essa base interdisciplinar contribui para a definição de critérios de risco, a interpretação qualificada dos sinais captados, a validação dos modelos e o desenvolvimento de conteúdos breves de orientação contextualizada associados aos alertas, de modo a oferecer aos responsáveis não apenas sinalização de risco, mas também apoio informativo cientificamente embasado.\n\nComo resultado, espera-se desenvolver uma solução mais precisa, explicável, modular e adaptativa, capaz de identificar precocemente riscos digitais, qualificar a interpretação de contexto e gravidade, reduzir classificações indevidas e oferecer alertas mais úteis e acionáveis para as famílias. O projeto busca, assim, contribuir para formas de cuidado mais eficazes no contexto digital e para ambientes online mais seguros, educativos e compatíveis com a proteção integral de crianças e adolescentes."
+  },
+  {
+   "edital": "Mais Inovação - Tecnologias Digitais - 2",
+   "ref": "3621/26",
+   "cnpj": "23.171.257/0001-01",
+   "proponente": "DALCA ROBOTICA LTDA",
+   "linha": "Linha Temática 3 - Robótica Avançada com Inteligência Artificial",
+   "uf": "RS",
+   "situacao": "Aprovado",
+   "status": "Em contratação",
+   "fase": null,
+   "valor_aprovado": 6753547.89,
+   "valor_solicitado": null,
+   "resumo": "O projeto propõe o desenvolvimento de célula robótica inteligente para correção automática de trajetórias com IA Adaptativa em acabamento de peças fundidas, baseado em escaneamento tridimensional e inteligência artificial. Atualmente, os robôs industriais executam trajetórias fixas geradas offline a partir do modelo CAD nominal, assumindo peças geometricamente idênticas. No entanto, o processo de fundição introduz variações dimensionais inevitáveis entre 0,5 mm e 5 mm, gerando retrabalho manual em 15% a 30% das peças e reduzindo a vida útil das ferramentas abrasivas. A solução integra um sistema de escaneamento 3D à célula robotizada, captura a nuvem de pontos da peça real, compara-a ao CAD por meio de algoritmos de registro ICP e segmentação inteligente, e aplica correções automáticas às trajetórias previamente programadas, ajustando posição e profundidade da ferramenta conforme a geometria real de cada peça. Os resultados esperados incluem redução do retrabalho manual entre 30% e 50%, aumento da vida útil de ferramentas entre 20% e 40% e redução do tempo de setup entre 50% e 70%, promovendo a robótica adaptativa nacional com impactos positivos em produtividade, sustentabilidade e condições de trabalho no setor de fundição."
   },
   {
    "edital": "Mais Inovação - Tecnologias Digitais - 2",
@@ -24867,6 +24881,20 @@
   },
   {
    "edital": "Mais Inovação - Tecnologias Digitais - 2",
+   "ref": "3070/26",
+   "cnpj": "34.226.198/0001-48",
+   "proponente": "Seazone Investimentos LTDA",
+   "linha": "Linha Temática 1 - Desenvolvimento da Pilha de Inteligência Artificial Nacional",
+   "uf": "SC",
+   "situacao": "Reprovado",
+   "status": "Reprovado",
+   "fase": null,
+   "valor_aprovado": null,
+   "valor_solicitado": 13860000.0,
+   "resumo": null
+  },
+  {
+   "edital": "Mais Inovação - Tecnologias Digitais - 2",
    "ref": "3071/26",
    "cnpj": "58.265.639/0001-89",
    "proponente": "CLOUDVBOX COMPUTING LTDA",
@@ -25399,20 +25427,6 @@
   },
   {
    "edital": "Mais Inovação - Tecnologias Digitais - 2",
-   "ref": "3070/26",
-   "cnpj": "34.226.198/0001-48",
-   "proponente": "Seazone Investimentos LTDA",
-   "linha": "Linha Temática 1 - Desenvolvimento da Pilha de Inteligência Artificial Nacional",
-   "uf": "SC",
-   "situacao": "Em análise",
-   "status": "Em análise",
-   "fase": "Análise de Mérito",
-   "valor_aprovado": null,
-   "valor_solicitado": 13860000.0,
-   "resumo": null
-  },
-  {
-   "edital": "Mais Inovação - Tecnologias Digitais - 2",
    "ref": "3110/26",
    "cnpj": "37.781.129/0001-94",
    "proponente": "TRL9 TECH - PESQUISA E DESENVOLVIMENTO EXPERIMENTAL EM CIENCIAS FISICAS E NATURAIS LTDA",
@@ -25465,20 +25479,6 @@
    "fase": "Análise de Mérito",
    "valor_aprovado": null,
    "valor_solicitado": 7570216.97,
-   "resumo": null
-  },
-  {
-   "edital": "Mais Inovação - Tecnologias Digitais - 2",
-   "ref": "3621/26",
-   "cnpj": "23.171.257/0001-01",
-   "proponente": "DALCA ROBOTICA LTDA",
-   "linha": "Linha Temática 3 - Robótica Avançada com Inteligência Artificial",
-   "uf": "RS",
-   "situacao": "Em análise",
-   "status": "Em análise",
-   "fase": "Análise de Mérito",
-   "valor_aprovado": null,
-   "valor_solicitado": 6879547.88,
    "resumo": null
   },
   {
@@ -35381,6 +35381,20 @@
   },
   {
    "edital": "Mais Inovação - Transformação Mineral - 2",
+   "ref": "4044/26",
+   "cnpj": "43.240.976/0001-44",
+   "proponente": "C3A INDUSTRIA DE METAIS EM GERAL LTDA",
+   "linha": "Linha 2 – Mineração Urbana",
+   "uf": "SP",
+   "situacao": "Aprovado",
+   "status": "Em contratação",
+   "fase": null,
+   "valor_aprovado": 19339298.08,
+   "valor_solicitado": null,
+   "resumo": "O cobre sustenta a eletrificação da economia. Cabos, motores, inversores, painéis fotovoltaicos e centrais de processamento de dados dependem dele, e o consumo mundial cresce em ritmo superior ao da abertura de novas minas. O Brasil ocupa nesse quadro uma posição desconfortável. A capacidade nacional de refino eletrolítico esteve historicamente concentrada em uma única planta, que atravessou recuperação judicial e longo período de inatividade, e mesmo essa produção parte de concentrado mineral trazido de fora. A indústria brasileira de fios, cabos, conexões e componentes elétricos compra hoje sua matéria-prima majoritariamente no exterior.\n \nAo mesmo tempo, o país gera refugo de cobre em volume expressivo e o devolve ao mercado por rotas térmicas de refino a fogo, que exigem fusão em altas temperaturas, queimam combustíveis fósseis, lançam dióxido de carbono e material particulado na atmosfera e entregam metal com pureza abaixo da exigida pelas aplicações elétricas mais nobres. Há, portanto, um recurso disponível dentro do território e uma lacuna tecnológica que impede sua conversão em produto de alto valor.\n \nEsta proposta pretende fechar tal lacuna por via hidrometalúrgica. A sucata de classe intermediária é dissolvida a frio em meio sulfúrico dentro de um reator de leito fixo, sem passar por qualquer forno, e o metal em solução volta ao estado sólido sobre chapas permanentes por eletrodeposição. O produto almejado é o cátodo com teor igual ou superior a 99,99%, compatível com o padrão Grau A da London Metal Exchange e apto às aplicações que hoje exigem material importado.\n \nA empresa já domina o lado catódico da operação, em escala piloto desde 2022. Falta a ela, e falta também como tecnologia industrial consolidada em qualquer mercado, o reator capaz de abastecer a célula sem interrupção a partir de descarte heterogêneo. Sucata de cobre número 2 chega carregando ferro, chumbo, estanho, zinco, vernizes, plásticos e óleos, em proporções que mudam de lote para lote. Como essa variabilidade se traduz em velocidade de ataque ácido, em qualidade do licor e em pureza do depósito é precisamente o conhecimento que se busca gerar.\n \nA investigação científica da dissolução será conduzida junto ao Instituto SENAI de Inovação em Eletroquímica, unidade credenciada como Unidade EMBRAPII, dotada de laboratório de hidrometalurgia e de infraestrutura analítica dedicada ao tema. A validação industrial acontecerá na planta da empresa em Itapevi ao longo de vinte e quatro meses, com escala crescente até trinta e duas células e três reatores.\n \nO ganho ambiental é mensurável. Por trabalhar em meio aquoso e sem combustão, o arranjo apresenta emissão direta de dióxido de carbono próxima de zero e não forma dióxido de enxofre, cuja geração é inerente às rotas que tratam minério sulfetado. A cada tonelada obtida corresponde a quase zero de rejeito sólido, contra volumes de duas a três ordens de grandeza superiores na via primária, e o aproveitamento metálico projetado situa-se entre 97% e 98%.\n \nO alcance econômico acompanha o ambiental. Sem mina, sem porto e sem logística de concentrado, o capital exigido por tonelada anual instalada cai, e a operação passa a ser viável em escalas médias, próximas de onde o descarte se acumula. Replicável em diferentes regiões, o modelo gera emprego qualificado e traz para a economia formal um comércio historicamente marcado por dúvida quanto à procedência.\n \nAo final, o país passaria a contar com engenharia própria para converter descarte em insumo da cadeia elétrica, reduzindo a exposição da indústria nacional à compra externa de metal refinado e à volatilidade de uma commodity cotada em moeda estrangeira. Além de fortalecer a cadeia produtiva nacional, a tecnologia carrega potencial de internacionalização, sobretudo para países que enfrentam o mesmo aumento de sucata metálica, a mesma necessidade de ampliar a circularidade de recursos minerais e a mesma pressão por reduzir emissões na produção de metais."
+  },
+  {
+   "edital": "Mais Inovação - Transformação Mineral - 2",
    "ref": "0522/26",
    "cnpj": "24.399.208/0001-93",
    "proponente": "ANEXO ENERGIA ESCO GOIAS EIRELI",
@@ -36189,20 +36203,6 @@
    "fase": "Análise de Mérito",
    "valor_aprovado": null,
    "valor_solicitado": 8592441.84,
-   "resumo": null
-  },
-  {
-   "edital": "Mais Inovação - Transformação Mineral - 2",
-   "ref": "4044/26",
-   "cnpj": "43.240.976/0001-44",
-   "proponente": "C3A INDUSTRIA DE METAIS EM GERAL LTDA",
-   "linha": "Linha 2 – Mineração Urbana",
-   "uf": "SP",
-   "situacao": "Em análise",
-   "status": "Em análise",
-   "fase": "Análise de Mérito",
-   "valor_aprovado": null,
-   "valor_solicitado": 19339298.08,
    "resumo": null
   },
   {
@@ -38811,6 +38811,20 @@
   },
   {
    "edital": "Mais Inovação - Transição Energética - 2",
+   "ref": "3720/26",
+   "cnpj": "23.637.697/0001-01",
+   "proponente": "Alcoa Alumínio S.A",
+   "linha": "Linha 6: Processos e componentes para a produção de Combustíveis Sustentáveis",
+   "uf": "PE",
+   "situacao": "Aprovado",
+   "status": "Em contratação",
+   "fase": null,
+   "valor_aprovado": 17057157.32,
+   "valor_solicitado": null,
+   "resumo": "O projeto NextFuel tem como objetivo desenvolver, integrar e validar, em escala piloto, uma rota termoquímica para conversão de biomassas lignocelulósicas residuais oriundas de operações de mineração, em frações de hidrocarbonetos renováveis candidatas a combustíveis sustentáveis. O projeto também contempla o aproveitamento de coprodutos e a avaliação do potencial de integração do syngas em balanços energéticos e de hidrogênio de processo, contribuindo para a construção de uma base técnica voltada ao escalonamento e replicabilidade futuro de rotas industriais de baixo carbono.\nA proposta busca transformar uma biomassa atualmente associada à gestão ambiental das operações minerárias em matéria-prima para uma rota de bioenergia avançada. Para isso, o projeto contempla etapas de rastreabilidade, preparação e caracterização da biomassa, conversão por pirólise, geração e qualificação de bio-óleo, biochar e syngas, pré-tratamento e upgrading do bio-óleo por hidrodesoxigenação/hidrogenação, separação, isomerização, fracionamento e avaliação técnico-regulatória preliminar das frações obtidas.\nO diferencial tecnológico do NextFuel está na validação de uma arquitetura modular, integrada e multi-feedstock, aplicada a biomassas heterogêneas provenientes de contextos minerários. Diferentemente de rotas baseadas em matérias-primas padronizadas, a proposta busca transformar a variabilidade físico-química da biomassa de supressão vegetal em parâmetro experimental controlado. Com isso, serão gerados envelopes de aceitação de feedstock, janelas operacionais de pirólise, parâmetros de condicionamento do bio-óleo, condições de upgrading, critérios de qualidade das frações renováveis e dossiês técnicos de produtos e coprodutos.\nA execução será conduzida por um arranjo em rede composto por empresas com atuação industrial no setor mineral, uma empresa integradora de soluções de descarbonização e ICTs brasileiras com competências em caracterização, biocombustíveis, modelagem, simulação, processos termoquímicos e avaliação técnico-científica. A infraestrutura prevista inclui a implantação de uma planta piloto em Recife/PE, apoiada por sistemas de preparação de biomassa, pirólise, condicionamento de bio-óleo, hidrodesoxigenação/hidrotratamento, separação, isomerização, fracionamento, instrumentação, automação, segurança de processo, análises laboratoriais e ferramentas computacionais de modelagem e simulação. \nAo longo do projeto, serão produzidos dados experimentais, laudos analíticos, balanços de massa e energia, parâmetros de processo, avaliação de coprodutos, análise ambiental preliminar, avaliação técnico-econômica e base de engenharia para subsidiar decisões futuras de continuidade tecnológica. A rota parte de uma solução que, sob a ótica de integração das técnicas, está em TRL 3 e busca alcançar o TRL 7, por meio da demonstração de protótipo em ambiente operacional relevante.\nO NextFuel contribui para a transição energética e a descarbonização industrial ao propor uma alternativa tecnológica para valorização de biomassa residual da mineração, ampliando a diversidade de matérias-primas potenciais para combustíveis sustentáveis e fortalecendo competências nacionais em bioenergia avançada. A iniciativa também pode apoiar, em etapas futuras, a redução da dependência de combustíveis fósseis em setores intensivos em energia, a geração de novos modelos de aproveitamento de coprodutos, a economia circular e a criação de conhecimento técnico replicável para diferentes territórios minerários e industriais."
+  },
+  {
+   "edital": "Mais Inovação - Transição Energética - 2",
    "ref": "3738/26",
    "cnpj": "14.309.992/0001-48",
    "proponente": "WEG DRIVES & CONTROLS - AUTOMACAO LTDA",
@@ -38836,6 +38850,20 @@
    "valor_aprovado": 7786230.0,
    "valor_solicitado": null,
    "resumo": "O projeto realizará o desenvolvimento e a validação de uma solução tecnológica para a produção de biometano a partir da codigestão anaeróbia de correntes residuais e de macrófitas de uma unidade de refino, contribuindo para a transição energética, a descarbonização industrial e a valorização de resíduos. A solução será desenvolvida em ambiente industrial na Acelen, integrando conhecimentos de engenharia, biotecnologia, automação e aproveitamento energético para transformar passivos ambientais em combustível renovável de elevado valor agregado.\nA tecnologia será baseada em um biodigestor anaeróbio contínuo do tipo Continuous Stirred Tank Reactor (CSTR), desenvolvido e otimizado especificamente para processar correntes heterogêneas provenientes da refinaria, incluindo esgoto sanitário, macrófitas aquáticas oriundas do manejo ambiental das barragens, lodo biológico e outras correntes orgânicas compatíveis. Diferentemente de sistemas atualmente utilizados no mercado nacional, aplicados a resíduos agropecuários, o projeto desenvolverá estratégias de pré-tratamento, homogeneização e codigestão capazes de garantir estabilidade microbiológica, elevada eficiência e a maximização da produção de metano, mesmo diante da variabilidade das correntes industriais.\nA plataforma compreenderá todas as etapas da cadeia tecnológica, incluindo caracterização dos resíduos, ensaios de potencial bioquímico do biometano, definição das melhores condições de codigestão, desenvolvimento da engenharia do reator CSTR, automação, monitoramento em tempo real das variáveis operacionais, purificação do biogás e obtenção de biometano com qualidade compatível para utilização energética na própria refinaria. A substituição parcial do gás natural fóssil por biometano contribuirá para reduzir as emissões de gases de efeito estufa, aumentar a participação de combustíveis renováveis na matriz energética industrial e fortalecer a segurança energética da unidade.\nComo parte do diferencial tecnológico, o projeto incorporará a valorização do digestato gerado na biodigestão por meio de sua conversão termoquímica, o que permitirá a produção de biochar e outros produtos de maior valor agregado, que poderão ser aplicados em processos da Acelen Renováves e no próprio processo de geração do biometano, incluindo ainda, a creditação de carbono para a Acelen. Essa abordagem amplia o aproveitamento dos resíduos, reduz a geração de passivos ambientais e estabelece uma plataforma integrada de economia circular para o setor de refino.\nEmbora o mercado brasileiro possua iniciativas consolidadas de produção de biometano a partir de dejetos agropecuários, vinhaça, resíduos agroindustriais e resíduos sólidos urbanos, ainda são escassas soluções voltadas ao desenvolvimento de rotas específicas para correntes residuais geradas em refinarias. O presente projeto diferencia-se justamente por integrar, em uma única plataforma tecnológica, a codigestão de resíduos industriais do refino, o desenvolvimento de um sistema CSTR otimizado para essas correntes, a produção de biometano para consumo interno da refinaria e a valorização do digestato, criando uma solução nacional de alta complexidade tecnológica, com capacidade de replicação e potencial para aplicação em outras unidades industriais.  \nAo final do projeto será obtida uma rota tecnológica validada em ambiente industrial, apta a apoiar a expansão da produção nacional de biometano, promover a redução das emissões de carbono, aumentar a eficiência no gerenciamento de resíduos industriais e contribuir para os objetivos da Nova Indústria Brasil e da transição energética brasileira. Espera-se, com o projeto, que a C4 e Resiburn possam expandir a solução para outras empresas do setor de energia."
+  },
+  {
+   "edital": "Mais Inovação - Transição Energética - 2",
+   "ref": "4364/26",
+   "cnpj": "19.710.442/0001-50",
+   "proponente": "Embeddo Computacão Aplicada Ltda",
+   "linha": "Linha 8 Captura, armazenamento, uso e monitoramento de CO2",
+   "uf": "PE",
+   "situacao": "Aprovado",
+   "status": "Em contratação",
+   "fase": null,
+   "valor_aprovado": 10318528.0,
+   "valor_solicitado": null,
+   "resumo": "O CarbonTRACE é um projeto de desenvolvimento de uma plataforma digital para rastreabilidade e mensuração auditável da pegada de carbono e das emissões evitadas em operações logísticas veiculares, com foco inicial em veículos pesados e frotas comerciais. O projeto enfrenta uma limitação recorrente em operações reais: a estimativa de emissões ainda depende, em muitos casos, de fatores médios genéricos, médias estáticas e modelos pouco aderentes ao contexto efetivo de uso dos ativos. Essa limitação reduz a confiabilidade das medições, dificulta a comparação entre cenários operacionais e restringe o uso dos resultados em gestão, compliance, auditoria e comprovação de descarbonização.\n\nPara enfrentar esse desafio, o projeto desenvolverá uma arquitetura integrada capaz de transformar dados operacionais heterogêneos em métricas confiáveis, rastreáveis e auditáveis de carbono operacional. A solução combinará conectividade veicular, processamento em borda, modelos analíticos para inferência de emissões, metodologia aberta de cálculo, rastreabilidade das evidências e mecanismos de confiança baseados em criptografia. Com isso, buscará superar abordagens baseadas apenas em fatores genéricos, permitindo medições mais sensíveis ao contexto real de uso dos veículos, às condições operacionais, aos cenários de referência e às intervenções realizadas para redução de emissões.\n\nA plataforma será estruturada a partir de componentes voltados à inferência de emissões e intensidade carbônica, ao cálculo rastreável da pegada de carbono e das emissões evitadas, à preservação da trilha de evidências que sustenta cada resultado e à transformação das medições em ações operacionais verificáveis. Dessa forma, o CarbonTRACE pretende apoiar empresas e instituições na gestão de emissões, na governança ESG, no compliance climático, na auditoria de resultados e na criação de novos serviços digitais associados à descarbonização logística.\n\nA validação tecnológica será progressiva, partindo de condições tecnicamente controladas até demonstração em ambiente operacional real com frotas de veículos pesados. A trajetória prevista evolui de TRL 4 para TRL 7, enfrentando desafios como inferência robusta a partir de dados indiretos, operação em borda sob conectividade intermitente, controle de deriva de dados ao longo do tempo, definição de cenários de referência e estimativa causal ou avaliação contrafactual entre intervenções operacionais e emissões evitadas. O projeto está diretamente alinhado à Linha 8 da Chamada Transição Energética, ao desenvolver solução digital e metodologia para mensuração da pegada de carbono e das emissões evitadas em processos logísticos reais.\n\nAlém de contribuir para eficiência operacional, governança climática e comprovação de resultados de descarbonização, o CarbonTRACE busca fortalecer capacidades tecnológicas nacionais e regionais em mensuração auditável de carbono, com desenvolvimento colaborativo no Nordeste e validação em ambiente operacional."
   },
   {
    "edital": "Mais Inovação - Transição Energética - 2",
@@ -41611,20 +41639,6 @@
   },
   {
    "edital": "Mais Inovação - Transição Energética - 2",
-   "ref": "3720/26",
-   "cnpj": "23.637.697/0001-01",
-   "proponente": "Alcoa Alumínio S.A",
-   "linha": "Linha 6: Processos e componentes para a produção de Combustíveis Sustentáveis",
-   "uf": "PE",
-   "situacao": "Em análise",
-   "status": "Em análise",
-   "fase": "Análise de Mérito",
-   "valor_aprovado": null,
-   "valor_solicitado": 17057157.32,
-   "resumo": null
-  },
-  {
-   "edital": "Mais Inovação - Transição Energética - 2",
    "ref": "3737/26",
    "cnpj": "32.333.513/0001-00",
    "proponente": "CLEANNANO PESQUISA E DESENVOLVIMENTO LTDA",
@@ -42755,20 +42769,6 @@
    "fase": "Análise de Mérito",
    "valor_aprovado": null,
    "valor_solicitado": 49874905.91,
-   "resumo": null
-  },
-  {
-   "edital": "Mais Inovação - Transição Energética - 2",
-   "ref": "4364/26",
-   "cnpj": "19.710.442/0001-50",
-   "proponente": "Embeddo Computacão Aplicada Ltda",
-   "linha": "Linha 8 Captura, armazenamento, uso e monitoramento de CO2",
-   "uf": "PE",
-   "situacao": "Em análise",
-   "status": "Em análise",
-   "fase": "Análise de Mérito",
-   "valor_aprovado": null,
-   "valor_solicitado": 10318528.0,
    "resumo": null
   },
   {
@@ -44396,5 +44396,5 @@
    "resumo": null
   }
  ],
- "coletado_em": "2026-12-22 14:35"
+ "coletado_em": "2026-12-23 14:24"
 }
