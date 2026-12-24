@@ -1,6 +1,12 @@
 {
  "execucoes": [
   {
+   "data": "2026-12-24 14:18",
+   "painel": "2026-12-23",
+   "alteracoes": 4,
+   "carga_inicial": false
+  },
+  {
    "data": "2026-12-23 14:24",
    "painel": "2026-12-22",
    "alteracoes": 14,
@@ -212,6 +218,50 @@
   }
  ],
  "eventos": [
+  {
+   "data": "2026-12-24 14:18",
+   "painel": "2026-12-23",
+   "edital": "Mais Inovação - Cadeias Agroindustriais Sustentáveis - 2",
+   "ref": "2981/26",
+   "cnpj": "55.064.562/0001-90",
+   "proponente": "Máquinas Agrícolas Jacto S.A",
+   "tipo": "Mudança de status",
+   "de": "Em contratação",
+   "para": "Em execução"
+  },
+  {
+   "data": "2026-12-24 14:18",
+   "painel": "2026-12-23",
+   "edital": "Mais Inovação - Cadeias Agroindustriais Sustentáveis - 2",
+   "ref": "5257/26",
+   "cnpj": "84.430.149/0001-09",
+   "proponente": "Duas Rodas Industrial S.A.",
+   "tipo": "Razão social alterado(a)",
+   "de": "Duas Rodas Industrial Ltda",
+   "para": "Duas Rodas Industrial S.A."
+  },
+  {
+   "data": "2026-12-24 14:18",
+   "painel": "2026-12-23",
+   "edital": "Mais Inovação - Cadeias Agroindustriais Sustentáveis - 2",
+   "ref": "3017/26",
+   "cnpj": "44.140.855/0001-93",
+   "proponente": "ENISA - INOVAÇÃO E INFRAESTRUTURAS S.A.",
+   "tipo": "Mudança de situação",
+   "de": "Em análise (Análise de Mérito)",
+   "para": "Reprovado"
+  },
+  {
+   "data": "2026-12-24 14:18",
+   "painel": "2026-12-23",
+   "edital": "Mais Inovação - Economia Circular e Cidades Sustentáveis - 2",
+   "ref": "#1831799",
+   "cnpj": "84.430.149/0001-09",
+   "proponente": "Duas Rodas Industrial S.A.",
+   "tipo": "Razão social alterado(a)",
+   "de": "Duas Rodas Industrial Ltda",
+   "para": "Duas Rodas Industrial S.A."
+  },
   {
    "data": "2026-12-23 14:24",
    "painel": "2026-12-22",

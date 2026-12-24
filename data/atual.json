@@ -1,5 +1,5 @@
 {
- "painel_atualizado_em": "2026-12-22",
+ "painel_atualizado_em": "2026-12-23",
  "editais": {
   "Cooperamais Brasil - Empresas": {
    "titulo": "Finep Cooperamais Brasil Tecnologias – Empresas",
@@ -1843,7 +1843,7 @@
    "linha": "Linha Temática I – P,D&I para aumento da produtividade agrícola e segurança alimentar nacionais",
    "uf": "SP",
    "situacao": "Aprovado",
-   "status": "Em contratação",
+   "status": "Em execução",
    "fase": null,
    "valor_aprovado": 5036748.0,
    "valor_solicitado": null,
@@ -3055,6 +3055,20 @@
   },
   {
    "edital": "Mais Inovação - Cadeias Agroindustriais Sustentáveis - 2",
+   "ref": "3017/26",
+   "cnpj": "44.140.855/0001-93",
+   "proponente": "ENISA - INOVAÇÃO E INFRAESTRUTURAS S.A.",
+   "linha": "Linha Temática I – P,D&I para aumento da produtividade agrícola e segurança alimentar nacionais",
+   "uf": "SP",
+   "situacao": "Reprovado",
+   "status": "Reprovado",
+   "fase": null,
+   "valor_aprovado": null,
+   "valor_solicitado": 25000000.0,
+   "resumo": null
+  },
+  {
+   "edital": "Mais Inovação - Cadeias Agroindustriais Sustentáveis - 2",
    "ref": "3203/26",
    "cnpj": "91.495.499/0001-00",
    "proponente": "Stara S.A. Indústria de Implementos Agrícolas",
@@ -3519,7 +3533,7 @@
    "edital": "Mais Inovação - Cadeias Agroindustriais Sustentáveis - 2",
    "ref": "5257/26",
    "cnpj": "84.430.149/0001-09",
-   "proponente": "Duas Rodas Industrial Ltda",
+   "proponente": "Duas Rodas Industrial S.A.",
    "linha": "Linha Temática III – Pesquisa, Desenvolvimento e Inovação em Alimentos",
    "uf": "AM",
    "situacao": "Indeferido",
@@ -3863,20 +3877,6 @@
    "fase": null,
    "valor_aprovado": null,
    "valor_solicitado": 8566910.0,
-   "resumo": null
-  },
-  {
-   "edital": "Mais Inovação - Cadeias Agroindustriais Sustentáveis - 2",
-   "ref": "3017/26",
-   "cnpj": "44.140.855/0001-93",
-   "proponente": "ENISA - INOVAÇÃO E INFRAESTRUTURAS S.A.",
-   "linha": "Linha Temática I – P,D&I para aumento da produtividade agrícola e segurança alimentar nacionais",
-   "uf": "SP",
-   "situacao": "Em análise",
-   "status": "Em análise",
-   "fase": "Análise de Mérito",
-   "valor_aprovado": null,
-   "valor_solicitado": 25000000.0,
    "resumo": null
   },
   {
@@ -12283,7 +12283,7 @@
    "edital": "Mais Inovação - Economia Circular e Cidades Sustentáveis - 2",
    "ref": "#1831799",
    "cnpj": "84.430.149/0001-09",
-   "proponente": "Duas Rodas Industrial Ltda",
+   "proponente": "Duas Rodas Industrial S.A.",
    "linha": "Linha 2 – Químicos de Renováveis",
    "uf": "SC",
    "situacao": "Em análise",
@@ -44396,5 +44396,5 @@
    "resumo": null
   }
  ],
- "coletado_em": "2026-12-23 14:24"
+ "coletado_em": "2026-12-24 14:18"
 }
