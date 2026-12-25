@@ -1,6 +1,12 @@
 {
  "execucoes": [
   {
+   "data": "2026-12-25 14:15",
+   "painel": "2026-12-24",
+   "alteracoes": 5,
+   "carga_inicial": false
+  },
+  {
    "data": "2026-12-24 14:18",
    "painel": "2026-12-23",
    "alteracoes": 4,
@@ -218,6 +224,61 @@
   }
  ],
  "eventos": [
+  {
+   "data": "2026-12-25 14:15",
+   "painel": "2026-12-24",
+   "edital": "Cooperamais Brasil - Empresas",
+   "ref": "#2435640",
+   "cnpj": "57.863.832/0001-59",
+   "proponente": "KATU AGRICULTURA DE PROCESSOS LTDA",
+   "tipo": "Incluída no painel",
+   "de": null,
+   "para": "Em análise (Habilitação)"
+  },
+  {
+   "data": "2026-12-25 14:15",
+   "painel": "2026-12-24",
+   "edital": "Cooperamais Brasil - Empresas",
+   "ref": "#2490456",
+   "cnpj": "94.038.874/0001-81",
+   "proponente": "CASA DO MECÂNICO LDTA",
+   "tipo": "Incluída no painel",
+   "de": null,
+   "para": "Em análise (Habilitação)"
+  },
+  {
+   "data": "2026-12-25 14:15",
+   "painel": "2026-12-24",
+   "edital": "Mais Inovação - Transição Energética - 2",
+   "ref": "4336/26",
+   "cnpj": "60.345.634/0001-08",
+   "proponente": "BOHNEN + MESSTEK - IMPORTAÇÃO E COMÉRCIO DE EQUIPAMENTOS LTDA",
+   "tipo": "Mudança de fase",
+   "de": "Habilitação",
+   "para": "Análise de Mérito"
+  },
+  {
+   "data": "2026-12-25 14:15",
+   "painel": "2026-12-24",
+   "edital": "Mais Inovação - Transição Energética - 2",
+   "ref": "4338/26",
+   "cnpj": "20.556.303/0001-00",
+   "proponente": "INGEFRAME ELETROMECÂNICA LTDA.",
+   "tipo": "Mudança de fase",
+   "de": "Habilitação",
+   "para": "Análise de Mérito"
+  },
+  {
+   "data": "2026-12-25 14:15",
+   "painel": "2026-12-24",
+   "edital": "Mais Inovação - Transição Energética - 2",
+   "ref": "4339/26",
+   "cnpj": "48.453.502/0001-02",
+   "proponente": "UFV FAZENDA SOL 1 SPE LTDA.",
+   "tipo": "Mudança de fase",
+   "de": "Habilitação",
+   "para": "Análise de Mérito"
+  },
   {
    "data": "2026-12-24 14:18",
    "painel": "2026-12-23",

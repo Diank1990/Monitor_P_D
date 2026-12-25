@@ -1,5 +1,5 @@
 {
- "painel_atualizado_em": "2026-12-23",
+ "painel_atualizado_em": "2026-12-24",
  "editais": {
   "Cooperamais Brasil - Empresas": {
    "titulo": "Finep Cooperamais Brasil Tecnologias – Empresas",
@@ -185,6 +185,20 @@
   },
   {
    "edital": "Cooperamais Brasil - Empresas",
+   "ref": "#2435640",
+   "cnpj": "57.863.832/0001-59",
+   "proponente": "KATU AGRICULTURA DE PROCESSOS LTDA",
+   "linha": "Desenvolvimento ou adaptação de máquinas agrícolas autopropulsadas para plantio e colheita de culturas relevantes para a agricultura familiar",
+   "uf": "GO",
+   "situacao": "Em análise",
+   "status": "Enviado",
+   "fase": "Habilitação",
+   "valor_aprovado": null,
+   "valor_solicitado": null,
+   "resumo": null
+  },
+  {
+   "edital": "Cooperamais Brasil - Empresas",
    "ref": "#2448890",
    "cnpj": "03.575.932/0001-50",
    "proponente": "Agropecuária Dal Ros Ltda",
@@ -209,6 +223,20 @@
    "fase": "Habilitação",
    "valor_aprovado": null,
    "valor_solicitado": 5116672.55,
+   "resumo": null
+  },
+  {
+   "edital": "Cooperamais Brasil - Empresas",
+   "ref": "#2490456",
+   "cnpj": "94.038.874/0001-81",
+   "proponente": "CASA DO MECÂNICO LDTA",
+   "linha": "Desenvolvimento de sistemas de processamento e beneficiamento de produtos agrícolas",
+   "uf": "RS",
+   "situacao": "Em análise",
+   "status": "Enviado",
+   "fase": "Habilitação",
+   "valor_aprovado": null,
+   "valor_solicitado": 7476859.92,
    "resumo": null
   },
   {
@@ -42514,7 +42542,7 @@
    "uf": "SP",
    "situacao": "Em análise",
    "status": "Em análise",
-   "fase": "Habilitação",
+   "fase": "Análise de Mérito",
    "valor_aprovado": null,
    "valor_solicitado": 47261171.0,
    "resumo": null
@@ -42542,7 +42570,7 @@
    "uf": "SP",
    "situacao": "Em análise",
    "status": "Em análise",
-   "fase": "Habilitação",
+   "fase": "Análise de Mérito",
    "valor_aprovado": null,
    "valor_solicitado": 8918280.0,
    "resumo": null
@@ -42556,7 +42584,7 @@
    "uf": "GO",
    "situacao": "Em análise",
    "status": "Em análise",
-   "fase": "Habilitação",
+   "fase": "Análise de Mérito",
    "valor_aprovado": null,
    "valor_solicitado": 11356218.15,
    "resumo": null
@@ -44396,5 +44424,5 @@
    "resumo": null
   }
  ],
- "coletado_em": "2026-12-24 14:18"
+ "coletado_em": "2026-12-25 14:15"
 }
