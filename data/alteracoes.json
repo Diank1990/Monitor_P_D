@@ -1,6 +1,12 @@
 {
  "execucoes": [
   {
+   "data": "2026-12-28 17:51",
+   "painel": "2026-12-24",
+   "alteracoes": 2,
+   "carga_inicial": false
+  },
+  {
    "data": "2026-12-25 14:15",
    "painel": "2026-12-24",
    "alteracoes": 5,
@@ -224,6 +230,28 @@
   }
  ],
  "eventos": [
+  {
+   "data": "2026-12-28 17:51",
+   "painel": "2026-12-24",
+   "edital": "Cooperamais Brasil - Empresas",
+   "ref": "#2435640",
+   "cnpj": "57.863.832/0001-59",
+   "proponente": "KATU AGRICULTURA DE PROCESSOS LTDA",
+   "tipo": "Valor solicitado alterado",
+   "de": null,
+   "para": 9571660.0
+  },
+  {
+   "data": "2026-12-28 17:51",
+   "painel": "2026-12-24",
+   "edital": "Mais Inovação - Cadeias Agroindustriais Sustentáveis - 2",
+   "ref": "4599/26",
+   "cnpj": "24.399.208/0001-93",
+   "proponente": "ANEXO ENERGIA ESCO GOIAS EIRELI",
+   "tipo": "Mudança de status",
+   "de": "Em contratação",
+   "para": "Em execução"
+  },
   {
    "data": "2026-12-25 14:15",
    "painel": "2026-12-24",

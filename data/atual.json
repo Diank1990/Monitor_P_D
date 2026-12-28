@@ -194,7 +194,7 @@
    "status": "Enviado",
    "fase": "Habilitação",
    "valor_aprovado": null,
-   "valor_solicitado": null,
+   "valor_solicitado": 9571660.0,
    "resumo": null
   },
   {
@@ -2123,7 +2123,7 @@
    "linha": "Linha Temática I – P,D&I para aumento da produtividade agrícola e segurança alimentar nacionais",
    "uf": "GO",
    "situacao": "Aprovado",
-   "status": "Em contratação",
+   "status": "Em execução",
    "fase": null,
    "valor_aprovado": 5597278.59,
    "valor_solicitado": null,
@@ -44424,5 +44424,5 @@
    "resumo": null
   }
  ],
- "coletado_em": "2026-12-25 14:15"
+ "coletado_em": "2026-12-28 17:51"
 }
