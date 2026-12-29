@@ -1,6 +1,12 @@
 {
  "execucoes": [
   {
+   "data": "2026-12-29 15:07",
+   "painel": "2026-12-28",
+   "alteracoes": 22,
+   "carga_inicial": false
+  },
+  {
    "data": "2026-12-28 17:51",
    "painel": "2026-12-24",
    "alteracoes": 2,
@@ -230,6 +236,248 @@
   }
  ],
  "eventos": [
+  {
+   "data": "2026-12-29 15:07",
+   "painel": "2026-12-28",
+   "edital": "Mais Inovação - Cadeias Agroindustriais Sustentáveis - 2",
+   "ref": "5346/26",
+   "cnpj": "07.220.874/0001-01",
+   "proponente": "Companhia de Alimentos do Nordeste CIALNE",
+   "tipo": "Mudança de situação",
+   "de": "Em análise (Habilitação)",
+   "para": "Indeferido"
+  },
+  {
+   "data": "2026-12-29 15:07",
+   "painel": "2026-12-28",
+   "edital": "Mais Inovação - Cadeias Agroindustriais Sustentáveis - 2",
+   "ref": "5347/26",
+   "cnpj": "11.799.539/0001-79",
+   "proponente": "Maná Alimentos Agroindústria LTDA",
+   "tipo": "Mudança de situação",
+   "de": "Em análise (Habilitação)",
+   "para": "Indeferido"
+  },
+  {
+   "data": "2026-12-29 15:07",
+   "painel": "2026-12-28",
+   "edital": "Mais Inovação - Cadeias Agroindustriais Sustentáveis - 2",
+   "ref": "5348/26",
+   "cnpj": "35.364.212/0001-32",
+   "proponente": "INSTITUTO AMAZONIA DE PESQUISA E DESENVOLVIMENTO EXPERIMENTAL EM CIENCIAS FISICAS E NATURAIS LTDA",
+   "tipo": "Mudança de situação",
+   "de": "Em análise (Habilitação)",
+   "para": "Indeferido"
+  },
+  {
+   "data": "2026-12-29 15:07",
+   "painel": "2026-12-28",
+   "edital": "Mais Inovação - Cadeias Agroindustriais Sustentáveis - 2",
+   "ref": "5349/26",
+   "cnpj": "37.866.100/0001-05",
+   "proponente": "CHAMPION FARMOQUIMICO LTDA",
+   "tipo": "Mudança de situação",
+   "de": "Em análise (Habilitação)",
+   "para": "Indeferido"
+  },
+  {
+   "data": "2026-12-29 15:07",
+   "painel": "2026-12-28",
+   "edital": "Mais Inovação - Cadeias Agroindustriais Sustentáveis - 2",
+   "ref": "5352/26",
+   "cnpj": "04.439.228/0001-33",
+   "proponente": "Tecnoquímica Indústria e Comércio Ltda.",
+   "tipo": "Mudança de situação",
+   "de": "Em análise (Habilitação)",
+   "para": "Indeferido"
+  },
+  {
+   "data": "2026-12-29 15:07",
+   "painel": "2026-12-28",
+   "edital": "Mais Inovação - Cadeias Agroindustriais Sustentáveis - 2",
+   "ref": "5354/26",
+   "cnpj": "33.837.198/0001-11",
+   "proponente": "AMAZONIA AGROFLORESTAL COMERCIALIZACAO DE PRODUTOS AGROFLORESTAIS LTDA",
+   "tipo": "Mudança de situação",
+   "de": "Em análise (Habilitação)",
+   "para": "Indeferido"
+  },
+  {
+   "data": "2026-12-29 15:07",
+   "painel": "2026-12-28",
+   "edital": "Mais Inovação - Cadeias Agroindustriais Sustentáveis - 2",
+   "ref": "5357/26",
+   "cnpj": "60.807.550/0001-49",
+   "proponente": "DEMETER AGRO BIOLOGICOS LTDA",
+   "tipo": "Mudança de situação",
+   "de": "Em análise (Habilitação)",
+   "para": "Indeferido"
+  },
+  {
+   "data": "2026-12-29 15:07",
+   "painel": "2026-12-28",
+   "edital": "Mais Inovação - Cadeias Agroindustriais Sustentáveis - 2",
+   "ref": "5358/26",
+   "cnpj": "28.660.479/0001-01",
+   "proponente": "OCTOPASS TECH SOLUTIONS LTDA",
+   "tipo": "Mudança de situação",
+   "de": "Em análise (Habilitação)",
+   "para": "Indeferido"
+  },
+  {
+   "data": "2026-12-29 15:07",
+   "painel": "2026-12-28",
+   "edital": "Mais Inovação - Cadeias Agroindustriais Sustentáveis - 2",
+   "ref": "5360/26",
+   "cnpj": "18.393.441/0001-66",
+   "proponente": "A.R.BELO LTDA",
+   "tipo": "Mudança de situação",
+   "de": "Em análise (Habilitação)",
+   "para": "Indeferido"
+  },
+  {
+   "data": "2026-12-29 15:07",
+   "painel": "2026-12-28",
+   "edital": "Mais Inovação - Cadeias Agroindustriais Sustentáveis - 2",
+   "ref": "5367/26",
+   "cnpj": "18.393.441/0001-66",
+   "proponente": "A.R.BELO LTDA",
+   "tipo": "Mudança de situação",
+   "de": "Em análise (Habilitação)",
+   "para": "Indeferido"
+  },
+  {
+   "data": "2026-12-29 15:07",
+   "painel": "2026-12-28",
+   "edital": "Mais Inovação - Cadeias Agroindustriais Sustentáveis - 2",
+   "ref": "5372/26",
+   "cnpj": "47.067.320/0001-22",
+   "proponente": "HILARY GIN COMERCIO DE BEBIDAS LTDA",
+   "tipo": "Mudança de situação",
+   "de": "Em análise (Habilitação)",
+   "para": "Indeferido"
+  },
+  {
+   "data": "2026-12-29 15:07",
+   "painel": "2026-12-28",
+   "edital": "Mais Inovação - Cadeias Agroindustriais Sustentáveis - 2",
+   "ref": "5373/26",
+   "cnpj": "31.988.408/0001-47",
+   "proponente": "AQUASOARES LTDA",
+   "tipo": "Mudança de situação",
+   "de": "Em análise (Habilitação)",
+   "para": "Indeferido"
+  },
+  {
+   "data": "2026-12-29 15:07",
+   "painel": "2026-12-28",
+   "edital": "Mais Inovação - Cadeias Agroindustriais Sustentáveis - 2",
+   "ref": "5375/26",
+   "cnpj": "23.496.940/0001-19",
+   "proponente": "TECHOME SERVICOS LTDA",
+   "tipo": "Mudança de situação",
+   "de": "Em análise (Habilitação)",
+   "para": "Indeferido"
+  },
+  {
+   "data": "2026-12-29 15:07",
+   "painel": "2026-12-28",
+   "edital": "Mais Inovação - Cadeias Agroindustriais Sustentáveis - 2",
+   "ref": "5377/26",
+   "cnpj": "24.039.793/0001-10",
+   "proponente": "EPER ENGENHARIA E ENERGIAS LTDA",
+   "tipo": "Mudança de situação",
+   "de": "Em análise (Habilitação)",
+   "para": "Indeferido"
+  },
+  {
+   "data": "2026-12-29 15:07",
+   "painel": "2026-12-28",
+   "edital": "Mais Inovação - Cadeias Agroindustriais Sustentáveis - 2",
+   "ref": "5378/26",
+   "cnpj": "39.922.545/0001-90",
+   "proponente": "Bactolac LTDA",
+   "tipo": "Mudança de situação",
+   "de": "Em análise (Habilitação)",
+   "para": "Indeferido"
+  },
+  {
+   "data": "2026-12-29 15:07",
+   "painel": "2026-12-28",
+   "edital": "Mais Inovação - Cadeias Agroindustriais Sustentáveis - 2",
+   "ref": "5379/26",
+   "cnpj": "53.092.147/0001-15",
+   "proponente": "AGPLANT BIOPRODUTOS LTDA",
+   "tipo": "Mudança de situação",
+   "de": "Em análise (Habilitação)",
+   "para": "Indeferido"
+  },
+  {
+   "data": "2026-12-29 15:07",
+   "painel": "2026-12-28",
+   "edital": "Mais Inovação - Cadeias Agroindustriais Sustentáveis - 2",
+   "ref": "5422/26",
+   "cnpj": "45.887.008/0001-50",
+   "proponente": "MBBF AGRO LTDA",
+   "tipo": "Mudança de situação",
+   "de": "Em análise (Habilitação)",
+   "para": "Indeferido"
+  },
+  {
+   "data": "2026-12-29 15:07",
+   "painel": "2026-12-28",
+   "edital": "Mais Inovação - Cadeias Agroindustriais Sustentáveis - 2",
+   "ref": "5427/26",
+   "cnpj": "26.533.244/0001-23",
+   "proponente": "Synergy Solutions Ltda",
+   "tipo": "Mudança de situação",
+   "de": "Em análise (Habilitação)",
+   "para": "Indeferido"
+  },
+  {
+   "data": "2026-12-29 15:07",
+   "painel": "2026-12-28",
+   "edital": "Mais Inovação - Cadeias Agroindustriais Sustentáveis - 2",
+   "ref": "5428/26",
+   "cnpj": "23.585.778/0001-05",
+   "proponente": "SBV SOLUÇÕES AMBIENTAIS LTDA",
+   "tipo": "Mudança de situação",
+   "de": "Em análise (Habilitação)",
+   "para": "Indeferido"
+  },
+  {
+   "data": "2026-12-29 15:07",
+   "painel": "2026-12-28",
+   "edital": "Mais Inovação - Mobilidade Sustentável - 2",
+   "ref": "5333/26",
+   "cnpj": "38.077.906/0001-87",
+   "proponente": "CREATURAE SERVICOS DE AUTOMACAO E COMERCIO DE MAQUINAS LTDA",
+   "tipo": "Mudança de situação",
+   "de": "Em análise (Habilitação)",
+   "para": "Indeferido"
+  },
+  {
+   "data": "2026-12-29 15:07",
+   "painel": "2026-12-28",
+   "edital": "Mais Inovação - Tecnologias Digitais - 2",
+   "ref": "3044/26",
+   "cnpj": "07.161.663/0001-37",
+   "proponente": "Clavis BBR Consultoria em Informática S.A.",
+   "tipo": "Mudança de status",
+   "de": "Em contratação",
+   "para": "Em execução"
+  },
+  {
+   "data": "2026-12-29 15:07",
+   "painel": "2026-12-28",
+   "edital": "Mais Inovação - Transição Energética - 2",
+   "ref": "4570/26",
+   "cnpj": "19.925.435/0001-75",
+   "proponente": "Nexsolar Soluções em Energia Solar LTDA",
+   "tipo": "Mudança de situação",
+   "de": "Em análise (Habilitação)",
+   "para": "Indeferido"
+  },
   {
    "data": "2026-12-28 17:51",
    "painel": "2026-12-24",
