@@ -1,6 +1,12 @@
 {
  "execucoes": [
   {
+   "data": "2026-12-30 14:42",
+   "painel": "2026-12-29",
+   "alteracoes": 2,
+   "carga_inicial": false
+  },
+  {
    "data": "2026-12-29 15:07",
    "painel": "2026-12-28",
    "alteracoes": 22,
@@ -236,6 +242,28 @@
   }
  ],
  "eventos": [
+  {
+   "data": "2026-12-30 14:42",
+   "painel": "2026-12-29",
+   "edital": "Mais Inovação - Cadeias Agroindustriais Sustentáveis - 2",
+   "ref": "5405/26",
+   "cnpj": "23.492.502/0001-82",
+   "proponente": "SYDY TECNOLOGIA LTDA",
+   "tipo": "Mudança de fase",
+   "de": "Habilitação",
+   "para": "Análise de Mérito"
+  },
+  {
+   "data": "2026-12-30 14:42",
+   "painel": "2026-12-29",
+   "edital": "Mais Inovação - Transição Energética - 2",
+   "ref": "4569/26",
+   "cnpj": "02.872.904/0001-32",
+   "proponente": "METTA de Resende Automação Industrial LTDA",
+   "tipo": "Mudança de fase",
+   "de": "Habilitação",
+   "para": "Análise de Mérito"
+  },
   {
    "data": "2026-12-29 15:07",
    "painel": "2026-12-28",

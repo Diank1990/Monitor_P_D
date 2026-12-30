@@ -1,5 +1,5 @@
 {
- "painel_atualizado_em": "2026-12-28",
+ "painel_atualizado_em": "2026-12-29",
  "editais": {
   "Cooperamais Brasil - Empresas": {
    "titulo": "Finep Cooperamais Brasil Tecnologias – Empresas",
@@ -4896,7 +4896,7 @@
    "uf": "MT",
    "situacao": "Em análise",
    "status": "Em análise",
-   "fase": "Habilitação",
+   "fase": "Análise de Mérito",
    "valor_aprovado": null,
    "valor_solicitado": 5015553.88,
    "resumo": null
@@ -44320,7 +44320,7 @@
    "uf": "RJ",
    "situacao": "Em análise",
    "status": "Em análise",
-   "fase": "Habilitação",
+   "fase": "Análise de Mérito",
    "valor_aprovado": null,
    "valor_solicitado": 46400000.0,
    "resumo": null
@@ -44424,5 +44424,5 @@
    "resumo": null
   }
  ],
- "coletado_em": "2026-12-29 15:07"
+ "coletado_em": "2026-12-30 14:42"
 }
